@@ -186,8 +186,14 @@ a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .lp-body p{font-size:13.5px;line-height:1.45}
 .lp-nums{display:flex;flex-wrap:wrap;gap:4px 10px;white-space:nowrap;font-size:12.5px;color:var(--muted);margin-top:auto;border-top:1px solid var(--line);padding-top:8px}
 .lp-nums b{color:var(--ink);font-weight:500}
-.hero .index{grid-template-columns:repeat(3,minmax(0,1fr))}
-.hero .index .big{font-size:clamp(20px,2.2vw,25px)}
+.hero .index{grid-template-columns:repeat(4,minmax(0,1fr))}
+.hero .index .big{font-size:clamp(19px,1.85vw,23px)}
+.hero .index a{padding:16px}
+.hero .index .k{font-size:12px}
+.hero .index small{font-size:13px}
+#go-mk .k{color:#c7bdff}
+.mk-flags{display:flex;flex-wrap:wrap;gap:7px;padding:4px 0 2px}
+.mk-flags img.flag{width:30px;margin:0;border-radius:4px}
 @media (max-width:980px){.lp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero .index{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.lp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .index{grid-template-columns:minmax(0,1fr)}.eg-top{grid-template-columns:minmax(0,1fr)}}
 
@@ -514,6 +520,27 @@ footer .in{border-top-color:var(--line)}
 img.flag{display:inline-block;width:1.45em;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:3px;vertical-align:-.2em;margin:0 .15em;box-shadow:0 0 0 1px rgba(255,255,255,.22),0 2px 6px -2px rgba(0,0,0,.6)}
 .case .label img.flag{width:1.6em}
 
+/* ===== Nawaa (case 05) ===== */
+:root{--nw:#3f6212;--nw-soft:#eef6e0}
+:root:not(#__g){--nw:#bef264;--nw-soft:rgba(190,242,100,.11)}
+#nw{--tone:var(--nw);--tone-soft:var(--nw-soft)}
+#go-nw .k{color:#bef264}
+.nw-brand{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr);gap:18px;align-items:stretch}
+.nw-hero{border-radius:18px;padding:26px 24px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;direction:rtl;text-align:right;
+  background:radial-gradient(120% 90% at 0% 0%,rgba(190,242,100,.22),transparent 60%),linear-gradient(160deg,#1b3a27,#132c1e 60%,#0b1a12);box-shadow:0 0 0 1px rgba(190,242,100,.25) inset,0 24px 50px -30px #000}
+.nw-hero b{font:800 clamp(30px,3.6vw,44px)/1.1 "Segoe UI",Tahoma,"Noto Sans Arabic",system-ui,sans-serif;color:#f3f7ea}
+.nw-hero span{font-size:16px;color:#cfe6a8}
+.nw-hero small{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:#bef264;direction:ltr;text-align:left}
+.nw-fams{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.nw-fam{border-radius:14px;padding:18px;background:rgba(14,16,34,.55);box-shadow:0 0 0 1px rgba(255,255,255,.08) inset;display:flex;flex-direction:column;gap:8px}
+.nw-fam h4{margin:0;font-size:17px;color:var(--ink)}
+.nw-fam h4 i{font-style:normal;display:block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--tone);margin-bottom:4px}
+.nw-fam ul{margin:0;padding:0;list-style:none;font-size:14px;line-height:1.5;color:var(--muted)}
+.nw-fam li::before{content:"· ";color:var(--tone)}
+.nw-gifts{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+.nw-gifts b{color:var(--ink);font-weight:600;margin-right:4px}
+@media (max-width:860px){.nw-brand{grid-template-columns:1fr}.nw-fams{grid-template-columns:1fr}}
+
 /* ===== compact layout ===== */
 .hl{color:#ffd54f;text-shadow:0 0 16px rgba(255,213,79,.45)}
 .clients{padding:40px 0 28px;border-bottom:1px solid var(--line);overflow:hidden}
@@ -583,7 +610,7 @@ html.js .hero h1 .ln{display:block;opacity:0;transform:translateY(40px);filter:b
 html.js .hero h1 .ln:nth-child(2){animation-delay:.12s}
 html.js .hero .label,html.js .hero .pitch,html.js .hero .contact,html.js .hero .cta,html.js .hero .index a{opacity:0;animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) forwards}
 html.js .hero .label{animation-delay:.05s} html.js .hero .pitch{animation-delay:.35s} html.js .hero .contact{animation-delay:.45s} html.js .hero .cta{animation-delay:.55s}
-html.js .hero .index a:nth-child(1){animation-delay:.65s} html.js .hero .index a:nth-child(2){animation-delay:.75s} html.js .hero .index a:nth-child(3){animation-delay:.85s} html.js .hero .index a:nth-child(4){animation-delay:.95s} html.js .hero .index a:nth-child(5){animation-delay:1.05s} html.js .hero .index a:nth-child(6){animation-delay:1.15s}
+html.js .hero .index a:nth-child(1){animation-delay:.65s} html.js .hero .index a:nth-child(2){animation-delay:.75s} html.js .hero .index a:nth-child(3){animation-delay:.85s} html.js .hero .index a:nth-child(4){animation-delay:.95s} html.js .hero .index a:nth-child(5){animation-delay:1.05s} html.js .hero .index a:nth-child(6){animation-delay:1.15s} html.js .hero .index a:nth-child(7){animation-delay:1.25s} html.js .hero .index a:nth-child(8){animation-delay:1.35s}
 @keyframes rise{to{opacity:1;transform:none;filter:blur(0)}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 .hero{position:relative;overflow:hidden}
@@ -829,10 +856,12 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
     <nav class="index" aria-label="Case studies">
       <a href="#aw" id="go-aw"><span class="k">01 · <img class="flag" src="img/flags/sa.svg" alt="Saudi Arabia flag" title="Saudi Arabia" width="20" height="15"> Riyadh · 2022–2025</span><span class="big">Adventure World</span><small>Game rentals &amp; events · ≈ SAR 1.5M sales in six months</small></a>
       <a href="#lx" id="go-lx"><span class="k">02 · <img class="flag" src="img/flags/ae.svg" alt="United Arab Emirates flag" title="United Arab Emirates" width="20" height="15"> UAE · 2023–2025</span><span class="big">Luxuria Rent Car</span><small>Car rental · 200-car fleet full in peak seasons</small></a>
-      <a href="#hc" id="go-hc"><span class="k">03 · <img class="flag" src="img/flags/jo.svg" alt="Jordan flag" title="Jordan" width="20" height="15"> Jordan → <img class="flag" src="img/flags/sa.svg" alt="Saudi Arabia flag" title="Saudi Arabia" width="20" height="15"> KSA · 2026–now</span><span class="big">House of Care</span><small>Healthy food · 150+ product Shopify store</small></a>
+      <a href="#hc" id="go-hc"><span class="k">03 · <img class="flag" src="img/flags/jo.svg" alt="Jordan flag" title="Jordan" width="20" height="15"> Jordan · 2026–now</span><span class="big">House of Care</span><small>Healthy food · 150+ product Shopify store</small></a>
       <a href="#ai" id="go-ai"><span class="k">04 · <img class="flag" src="img/flags/jo.svg" alt="Jordan flag" title="Jordan" width="20" height="15"> AI product · 2026</span><span class="big">Layan AI assistant</span><small>Answers, sells &amp; hands off on WhatsApp, 24/7</small></a>
-      <a href="#bb" id="go-bb"><span class="k">05 · <img class="flag" src="img/flags/us.svg" alt="United States flag" title="United States" width="20" height="15"> USA · Dec 2026–now</span><span class="big">BlinkBuy</span><small>US closeout grocery store · Shopify flash deals</small></a>
-      <a href="#eg" id="go-eg"><span class="k">06 · <img class="flag" src="img/flags/eg.svg" alt="Egypt flag" title="Egypt" width="20" height="15"> Alexandria · 2025–2026</span><span class="big">Local brands</span><small>Fashion, food, sports &amp; retail · video content</small></a>
+      <a href="#nw" id="go-nw"><span class="k">05 · <img class="flag" src="img/flags/sa.svg" alt="Saudi Arabia flag" title="Saudi Arabia" width="20" height="15"> Riyadh · 2026–now</span><span class="big">Nawaa Naturals</span><small>Natural sweeteners · Saudi Shopify store</small></a>
+      <a href="#bb" id="go-bb"><span class="k">06 · <img class="flag" src="img/flags/us.svg" alt="United States flag" title="United States" width="20" height="15"> USA · Dec 2026–now</span><span class="big">BlinkBuy</span><small>US closeout grocery store · Shopify flash deals</small></a>
+      <a href="#eg" id="go-eg"><span class="k">07 · <img class="flag" src="img/flags/eg.svg" alt="Egypt flag" title="Egypt" width="20" height="15"> Alexandria · 2025–26</span><span class="big">Local brands</span><small>Fashion, food, sports &amp; retail · video content</small></a>
+      <a href="#aw" id="go-mk" class="mk"><span class="k">5 markets · 7 cases</span><span class="mk-flags"><img class="flag" src="img/flags/sa.svg" alt="Saudi Arabia flag" title="Saudi Arabia" width="20" height="15"><img class="flag" src="img/flags/ae.svg" alt="United Arab Emirates flag" title="United Arab Emirates" width="20" height="15"><img class="flag" src="img/flags/jo.svg" alt="Jordan flag" title="Jordan" width="20" height="15"><img class="flag" src="img/flags/us.svg" alt="United States flag" title="United States" width="20" height="15"><img class="flag" src="img/flags/eg.svg" alt="Egypt flag" title="Egypt" width="20" height="15"></span><small>Saudi Arabia, UAE, Jordan, USA and Egypt</small></a>
     </nav>
   </div>
 </section>
@@ -847,8 +876,8 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
 </section>
 
 <section class="clients" aria-label="Brands I've worked with">
-  <div class="in"><span class="label">Brands I've worked with · KSA · UAE · Jordan · Egypt</span></div>
-  <div class="lg-row"><ul class="lg-track"><li><img src="img/logos/adventureworld.jpg" alt="Adventure World" loading="lazy" width="72" height="72"></li><li><img src="img/logos/luxuria.jpg" alt="Luxuria Car Rental" loading="lazy" width="72" height="72"></li><li><img src="img/logos/snapchat.jpg" alt="Snapchat" loading="lazy" width="72" height="72"></li><li><img src="img/logos/gp.jpg" alt="GP Sports Complex" loading="lazy" width="72" height="72"></li><li><img src="img/logos/medal.jpg" alt="Medal Swimming Academy" loading="lazy" width="72" height="72"></li><li><img src="img/logos/ak.jpg" alt="AK Swimming Team" loading="lazy" width="72" height="72"></li><li><img src="img/logos/nawa.jpg" alt="Nawa Natural" loading="lazy" width="72" height="72"></li><li><img src="img/logos/classy.jpg" alt="Classy Egypt Tours" loading="lazy" width="72" height="72"></li><li><img src="img/logos/borsippa.jpg" alt="Borsippa Tourism" loading="lazy" width="72" height="72"></li><li><img src="img/logos/misso.jpg" alt="Misso Lounge" loading="lazy" width="72" height="72"></li><li><img src="img/logos/adventureworld.jpg" aria-hidden="true" alt="Adventure World" loading="lazy" width="72" height="72"></li><li><img src="img/logos/luxuria.jpg" aria-hidden="true" alt="Luxuria Car Rental" loading="lazy" width="72" height="72"></li><li><img src="img/logos/snapchat.jpg" aria-hidden="true" alt="Snapchat" loading="lazy" width="72" height="72"></li><li><img src="img/logos/gp.jpg" aria-hidden="true" alt="GP Sports Complex" loading="lazy" width="72" height="72"></li><li><img src="img/logos/medal.jpg" aria-hidden="true" alt="Medal Swimming Academy" loading="lazy" width="72" height="72"></li><li><img src="img/logos/ak.jpg" aria-hidden="true" alt="AK Swimming Team" loading="lazy" width="72" height="72"></li><li><img src="img/logos/nawa.jpg" aria-hidden="true" alt="Nawa Natural" loading="lazy" width="72" height="72"></li><li><img src="img/logos/classy.jpg" aria-hidden="true" alt="Classy Egypt Tours" loading="lazy" width="72" height="72"></li><li><img src="img/logos/borsippa.jpg" aria-hidden="true" alt="Borsippa Tourism" loading="lazy" width="72" height="72"></li><li><img src="img/logos/misso.jpg" aria-hidden="true" alt="Misso Lounge" loading="lazy" width="72" height="72"></li><li><img src="img/logos/adventureworld.jpg" aria-hidden="true" alt="Adventure World" loading="lazy" width="72" height="72"></li><li><img src="img/logos/luxuria.jpg" aria-hidden="true" alt="Luxuria Car Rental" loading="lazy" width="72" height="72"></li><li><img src="img/logos/snapchat.jpg" aria-hidden="true" alt="Snapchat" loading="lazy" width="72" height="72"></li><li><img src="img/logos/gp.jpg" aria-hidden="true" alt="GP Sports Complex" loading="lazy" width="72" height="72"></li><li><img src="img/logos/medal.jpg" aria-hidden="true" alt="Medal Swimming Academy" loading="lazy" width="72" height="72"></li><li><img src="img/logos/ak.jpg" aria-hidden="true" alt="AK Swimming Team" loading="lazy" width="72" height="72"></li><li><img src="img/logos/nawa.jpg" aria-hidden="true" alt="Nawa Natural" loading="lazy" width="72" height="72"></li><li><img src="img/logos/classy.jpg" aria-hidden="true" alt="Classy Egypt Tours" loading="lazy" width="72" height="72"></li><li><img src="img/logos/borsippa.jpg" aria-hidden="true" alt="Borsippa Tourism" loading="lazy" width="72" height="72"></li><li><img src="img/logos/misso.jpg" aria-hidden="true" alt="Misso Lounge" loading="lazy" width="72" height="72"></li><li><img src="img/logos/adventureworld.jpg" aria-hidden="true" alt="Adventure World" loading="lazy" width="72" height="72"></li><li><img src="img/logos/luxuria.jpg" aria-hidden="true" alt="Luxuria Car Rental" loading="lazy" width="72" height="72"></li><li><img src="img/logos/snapchat.jpg" aria-hidden="true" alt="Snapchat" loading="lazy" width="72" height="72"></li><li><img src="img/logos/gp.jpg" aria-hidden="true" alt="GP Sports Complex" loading="lazy" width="72" height="72"></li><li><img src="img/logos/medal.jpg" aria-hidden="true" alt="Medal Swimming Academy" loading="lazy" width="72" height="72"></li><li><img src="img/logos/ak.jpg" aria-hidden="true" alt="AK Swimming Team" loading="lazy" width="72" height="72"></li><li><img src="img/logos/nawa.jpg" aria-hidden="true" alt="Nawa Natural" loading="lazy" width="72" height="72"></li><li><img src="img/logos/classy.jpg" aria-hidden="true" alt="Classy Egypt Tours" loading="lazy" width="72" height="72"></li><li><img src="img/logos/borsippa.jpg" aria-hidden="true" alt="Borsippa Tourism" loading="lazy" width="72" height="72"></li><li><img src="img/logos/misso.jpg" aria-hidden="true" alt="Misso Lounge" loading="lazy" width="72" height="72"></li></ul></div>
+  <div class="in"><span class="label">Brands I've worked with · KSA · UAE · Jordan · USA · Egypt</span></div>
+  <div class="lg-row"><ul class="lg-track"><li><img src="img/logos/adventureworld.jpg" alt="Adventure World" loading="lazy" width="72" height="72"></li><li><img src="img/logos/luxuria.jpg" alt="Luxuria Car Rental" loading="lazy" width="72" height="72"></li><li><img src="img/logos/snapchat.jpg" alt="Snapchat" loading="lazy" width="72" height="72"></li><li><img src="img/logos/gp.jpg" alt="GP Sports Complex" loading="lazy" width="72" height="72"></li><li><img src="img/logos/medal.jpg" alt="Medal Swimming Academy" loading="lazy" width="72" height="72"></li><li><img src="img/logos/ak.jpg" alt="AK Swimming Team" loading="lazy" width="72" height="72"></li><li><img src="img/logos/nawa.jpg" alt="Nawaa Naturals" loading="lazy" width="72" height="72"></li><li><img src="img/logos/classy.jpg" alt="Classy Egypt Tours" loading="lazy" width="72" height="72"></li><li><img src="img/logos/borsippa.jpg" alt="Borsippa Tourism" loading="lazy" width="72" height="72"></li><li><img src="img/logos/misso.jpg" alt="Misso Lounge" loading="lazy" width="72" height="72"></li><li><img src="img/logos/adventureworld.jpg" aria-hidden="true" alt="Adventure World" loading="lazy" width="72" height="72"></li><li><img src="img/logos/luxuria.jpg" aria-hidden="true" alt="Luxuria Car Rental" loading="lazy" width="72" height="72"></li><li><img src="img/logos/snapchat.jpg" aria-hidden="true" alt="Snapchat" loading="lazy" width="72" height="72"></li><li><img src="img/logos/gp.jpg" aria-hidden="true" alt="GP Sports Complex" loading="lazy" width="72" height="72"></li><li><img src="img/logos/medal.jpg" aria-hidden="true" alt="Medal Swimming Academy" loading="lazy" width="72" height="72"></li><li><img src="img/logos/ak.jpg" aria-hidden="true" alt="AK Swimming Team" loading="lazy" width="72" height="72"></li><li><img src="img/logos/nawa.jpg" aria-hidden="true" alt="Nawaa Naturals" loading="lazy" width="72" height="72"></li><li><img src="img/logos/classy.jpg" aria-hidden="true" alt="Classy Egypt Tours" loading="lazy" width="72" height="72"></li><li><img src="img/logos/borsippa.jpg" aria-hidden="true" alt="Borsippa Tourism" loading="lazy" width="72" height="72"></li><li><img src="img/logos/misso.jpg" aria-hidden="true" alt="Misso Lounge" loading="lazy" width="72" height="72"></li><li><img src="img/logos/adventureworld.jpg" aria-hidden="true" alt="Adventure World" loading="lazy" width="72" height="72"></li><li><img src="img/logos/luxuria.jpg" aria-hidden="true" alt="Luxuria Car Rental" loading="lazy" width="72" height="72"></li><li><img src="img/logos/snapchat.jpg" aria-hidden="true" alt="Snapchat" loading="lazy" width="72" height="72"></li><li><img src="img/logos/gp.jpg" aria-hidden="true" alt="GP Sports Complex" loading="lazy" width="72" height="72"></li><li><img src="img/logos/medal.jpg" aria-hidden="true" alt="Medal Swimming Academy" loading="lazy" width="72" height="72"></li><li><img src="img/logos/ak.jpg" aria-hidden="true" alt="AK Swimming Team" loading="lazy" width="72" height="72"></li><li><img src="img/logos/nawa.jpg" aria-hidden="true" alt="Nawaa Naturals" loading="lazy" width="72" height="72"></li><li><img src="img/logos/classy.jpg" aria-hidden="true" alt="Classy Egypt Tours" loading="lazy" width="72" height="72"></li><li><img src="img/logos/borsippa.jpg" aria-hidden="true" alt="Borsippa Tourism" loading="lazy" width="72" height="72"></li><li><img src="img/logos/misso.jpg" aria-hidden="true" alt="Misso Lounge" loading="lazy" width="72" height="72"></li><li><img src="img/logos/adventureworld.jpg" aria-hidden="true" alt="Adventure World" loading="lazy" width="72" height="72"></li><li><img src="img/logos/luxuria.jpg" aria-hidden="true" alt="Luxuria Car Rental" loading="lazy" width="72" height="72"></li><li><img src="img/logos/snapchat.jpg" aria-hidden="true" alt="Snapchat" loading="lazy" width="72" height="72"></li><li><img src="img/logos/gp.jpg" aria-hidden="true" alt="GP Sports Complex" loading="lazy" width="72" height="72"></li><li><img src="img/logos/medal.jpg" aria-hidden="true" alt="Medal Swimming Academy" loading="lazy" width="72" height="72"></li><li><img src="img/logos/ak.jpg" aria-hidden="true" alt="AK Swimming Team" loading="lazy" width="72" height="72"></li><li><img src="img/logos/nawa.jpg" aria-hidden="true" alt="Nawaa Naturals" loading="lazy" width="72" height="72"></li><li><img src="img/logos/classy.jpg" aria-hidden="true" alt="Classy Egypt Tours" loading="lazy" width="72" height="72"></li><li><img src="img/logos/borsippa.jpg" aria-hidden="true" alt="Borsippa Tourism" loading="lazy" width="72" height="72"></li><li><img src="img/logos/misso.jpg" aria-hidden="true" alt="Misso Lounge" loading="lazy" width="72" height="72"></li></ul></div>
   <div class="lg-row rev"><ul class="lg-track"><li><img src="img/logos/ats.jpg" alt="ATS" loading="lazy" width="72" height="72"></li><li><img src="img/logos/alsun.jpg" alt="ALSUN Bookkeeping" loading="lazy" width="72" height="72"></li><li><img src="img/logos/diamond.jpg" alt="The Diamond Market" loading="lazy" width="72" height="72"></li><li><img src="img/logos/eco.jpg" alt="ECO Properties" loading="lazy" width="72" height="72"></li><li><img src="img/logos/advancedline-trade.jpg" alt="Advanced Line Trading" loading="lazy" width="72" height="72"></li><li><img src="img/logos/advancedline.jpg" alt="Advanced Line" loading="lazy" width="72" height="72"></li><li><img src="img/logos/bakiza.jpg" alt="Tant Bakiza" loading="lazy" width="72" height="72"></li><li><img src="img/logos/delawa.jpg" alt="Delawa Desserts" loading="lazy" width="72" height="72"></li><li><img src="img/logos/sunflowers.jpg" alt="Sun Flowers" loading="lazy" width="72" height="72"></li><li><img src="img/logos/jamal.jpg" alt="Jamal Adv. &amp; Dec." loading="lazy" width="72" height="72"></li><li><img src="img/logos/ats.jpg" aria-hidden="true" alt="ATS" loading="lazy" width="72" height="72"></li><li><img src="img/logos/alsun.jpg" aria-hidden="true" alt="ALSUN Bookkeeping" loading="lazy" width="72" height="72"></li><li><img src="img/logos/diamond.jpg" aria-hidden="true" alt="The Diamond Market" loading="lazy" width="72" height="72"></li><li><img src="img/logos/eco.jpg" aria-hidden="true" alt="ECO Properties" loading="lazy" width="72" height="72"></li><li><img src="img/logos/advancedline-trade.jpg" aria-hidden="true" alt="Advanced Line Trading" loading="lazy" width="72" height="72"></li><li><img src="img/logos/advancedline.jpg" aria-hidden="true" alt="Advanced Line" loading="lazy" width="72" height="72"></li><li><img src="img/logos/bakiza.jpg" aria-hidden="true" alt="Tant Bakiza" loading="lazy" width="72" height="72"></li><li><img src="img/logos/delawa.jpg" aria-hidden="true" alt="Delawa Desserts" loading="lazy" width="72" height="72"></li><li><img src="img/logos/sunflowers.jpg" aria-hidden="true" alt="Sun Flowers" loading="lazy" width="72" height="72"></li><li><img src="img/logos/jamal.jpg" aria-hidden="true" alt="Jamal Adv. &amp; Dec." loading="lazy" width="72" height="72"></li><li><img src="img/logos/ats.jpg" aria-hidden="true" alt="ATS" loading="lazy" width="72" height="72"></li><li><img src="img/logos/alsun.jpg" aria-hidden="true" alt="ALSUN Bookkeeping" loading="lazy" width="72" height="72"></li><li><img src="img/logos/diamond.jpg" aria-hidden="true" alt="The Diamond Market" loading="lazy" width="72" height="72"></li><li><img src="img/logos/eco.jpg" aria-hidden="true" alt="ECO Properties" loading="lazy" width="72" height="72"></li><li><img src="img/logos/advancedline-trade.jpg" aria-hidden="true" alt="Advanced Line Trading" loading="lazy" width="72" height="72"></li><li><img src="img/logos/advancedline.jpg" aria-hidden="true" alt="Advanced Line" loading="lazy" width="72" height="72"></li><li><img src="img/logos/bakiza.jpg" aria-hidden="true" alt="Tant Bakiza" loading="lazy" width="72" height="72"></li><li><img src="img/logos/delawa.jpg" aria-hidden="true" alt="Delawa Desserts" loading="lazy" width="72" height="72"></li><li><img src="img/logos/sunflowers.jpg" aria-hidden="true" alt="Sun Flowers" loading="lazy" width="72" height="72"></li><li><img src="img/logos/jamal.jpg" aria-hidden="true" alt="Jamal Adv. &amp; Dec." loading="lazy" width="72" height="72"></li><li><img src="img/logos/ats.jpg" aria-hidden="true" alt="ATS" loading="lazy" width="72" height="72"></li><li><img src="img/logos/alsun.jpg" aria-hidden="true" alt="ALSUN Bookkeeping" loading="lazy" width="72" height="72"></li><li><img src="img/logos/diamond.jpg" aria-hidden="true" alt="The Diamond Market" loading="lazy" width="72" height="72"></li><li><img src="img/logos/eco.jpg" aria-hidden="true" alt="ECO Properties" loading="lazy" width="72" height="72"></li><li><img src="img/logos/advancedline-trade.jpg" aria-hidden="true" alt="Advanced Line Trading" loading="lazy" width="72" height="72"></li><li><img src="img/logos/advancedline.jpg" aria-hidden="true" alt="Advanced Line" loading="lazy" width="72" height="72"></li><li><img src="img/logos/bakiza.jpg" aria-hidden="true" alt="Tant Bakiza" loading="lazy" width="72" height="72"></li><li><img src="img/logos/delawa.jpg" aria-hidden="true" alt="Delawa Desserts" loading="lazy" width="72" height="72"></li><li><img src="img/logos/sunflowers.jpg" aria-hidden="true" alt="Sun Flowers" loading="lazy" width="72" height="72"></li><li><img src="img/logos/jamal.jpg" aria-hidden="true" alt="Jamal Adv. &amp; Dec." loading="lazy" width="72" height="72"></li></ul></div>
 </section>
 
@@ -1146,18 +1175,18 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
   <div class="in">
     <div class="case-top">
       <div>
-        <span class="label">Case 03 · <img class="flag" src="img/flags/jo.svg" alt="Jordan flag" title="Jordan" width="20" height="15"> Jordan → <img class="flag" src="img/flags/sa.svg" alt="Saudi Arabia flag" title="Saudi Arabia" width="20" height="15"> KSA · Apr 2026 – now</span>
-        <h2>House of Care<span>A 150+ product Shopify store, built for launch and for the Saudi market</span></h2>
-        <div class="chips"><span class="chip">Healthy food DTC</span><span class="chip">Shopify</span><span class="chip">Currently in launch</span></div>
+        <span class="label">Case 03 · <img class="flag" src="img/flags/jo.svg" alt="Jordan flag" title="Jordan" width="20" height="15"> Jordan · Apr 2026 – now</span>
+        <h2>House of Care<span>A 150+ product Shopify store for healthy, keto and sugar-free food in Jordan</span></h2>
+        <div class="chips"><span class="chip">Healthy food DTC</span><span class="chip">Shopify</span><span class="chip">New design</span></div>
       </div>
-      <p class="lede">House of Care is a Jordanian healthy-food brand with six years of history that sells online only. I own the online store and its launch: building the Shopify store, getting the product data right, setting up WhatsApp ordering and planning the first ad campaigns. Next comes Saudi Arabia, added as a second market on the same store.</p>
+      <p class="lede">House of Care is a Jordanian healthy-food brand with six years of history that sells online only. I own the online store and its launch: building the Shopify store, getting the product data right, setting up WhatsApp ordering and planning the first ad campaigns. The store now runs on a completely new design: shop by category or by diet, from keto and low-carb to intermittent fasting, with next-day delivery across Jordan and free delivery over 30 JOD.</p>
     </div>
 
     <div class="kpis">
       <div class="kpi"><span class="num">150+</span><small>products listed and audited</small></div>
       <div class="kpi"><span class="num">18</span><small>collections structured for browsing and SEO</small></div>
       <div class="kpi"><span class="num">14</span><small>nutrition fields per product, stored as metafields</small></div>
-      <div class="kpi"><span class="num">2</span><small>markets: Jordan live, KSA via Shopify Markets</small></div>
+      <div class="kpi"><span class="num">24h</span><small>delivery across Jordan on orders before 6 pm</small></div>
     </div>
 
     <figure class="devices" aria-label="houseofcarejo.com on desktop and mobile">
@@ -1166,7 +1195,7 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
         <div class="base"></div>
       </div>
       <div class="mobile"><div class="notch"></div><img src="img/hc-mobile.jpg" alt="House of Care store on mobile: matcha offer, free-delivery bar and product badges" loading="lazy"></div></div>
-      <figcaption>houseofcarejo.com, Arabic right-to-left storefront on Shopify</figcaption>
+      <figcaption>houseofcarejo.com, the first version of the Arabic storefront; the new design is live on the site</figcaption>
     </figure>
 
     <button class="more-btn" type="button" aria-expanded="false" aria-controls="hc-more"><span class="t">View full case</span><span class="ic" aria-hidden="true">＋</span></button>
@@ -1191,7 +1220,7 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
       <div class="group"><h3>Launch &amp; growth</h3><ul>
         <li>Planned the first Meta campaigns: Sales objective with broad targeting, then retargeting from week two.</li>
         <li>Produced pre-launch content, including AI-generated product videos with Arabic voiceover.</li>
-        <li>Prepared the Saudi entry: market research, keyword research and Shopify Markets on the existing store.</li>
+        <li>Moved the store to a completely new design: shop by category or by diet, best deals, FAQ and blog guides on the homepage.</li>
       </ul></div>
     </div>
     <p class="fine">The store has just launched, so there are no sales figures to show yet. This case is about the build.</p>
@@ -1259,11 +1288,64 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
 
 
 <!-- CASE 05 -->
+<section class="case" id="nw">
+  <div class="in">
+    <div class="case-top">
+      <div>
+        <span class="label">Case 05 · <img class="flag" src="img/flags/sa.svg" alt="Saudi Arabia flag" title="Saudi Arabia" width="20" height="15"> Riyadh, KSA · 2026 – now</span>
+        <h2>Nawaa Naturals<span>A Saudi Shopify store for natural, sugar-free sweeteners, on a completely new design</span></h2>
+        <div class="chips"><span class="chip">Healthy food DTC</span><span class="chip">Shopify</span><span class="chip">Saudi Arabia</span><span class="chip">New design</span></div>
+      </div>
+      <p class="lede">Nawaa Naturals (<bdi lang="ar">نواة الطبيعة</bdi>) sells natural, sugar-free sweeteners in Saudi Arabia: monk fruit, stevia and a Healthy Energy line, with the taste of sugar and none of the bitterness. I built the Arabic Shopify store around one simple promise, "Natural. Pure. Healthy.", organised the range into three clear families, added gift boxes for the moments people buy for, put the organic certifications up front and set free shipping from 250 SAR.</p>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi"><span class="num">3</span><small>product families: Monk Fruit, Stevia, Healthy Energy</small></div>
+      <div class="kpi"><span class="num">2</span><small>organic certifications shown up front: USDA and EU</small></div>
+      <div class="kpi"><span class="num">3</span><small>gift boxes: Ramadan, office and baking</small></div>
+      <div class="kpi"><span class="num">250</span><small>SAR free-shipping threshold across Saudi Arabia</small></div>
+    </div>
+
+    <div class="nw-brand" aria-label="Nawaa Naturals brand and range">
+      <div class="nw-hero"><small>nawaa.sa</small><b>طبيعي. نقي. صحي.</b><span>بطعم السكر وبدون مرارة</span></div>
+      <div class="nw-fams">
+        <div class="nw-fam"><h4><i>Family 01</i>Monk Fruit</h4><ul><li>Pure monk fruit extract, 20 g</li><li>Organic monk fruit + erythritol, 1 kg and 2 kg</li></ul></div>
+        <div class="nw-fam"><h4><i>Family 02</i>Stevia</h4><ul><li>Stevia drops, 10 ml</li><li>Natural, zero-sugar sweetening</li></ul></div>
+        <div class="nw-fam"><h4><i>Family 03</i>Healthy Energy</h4><ul><li>MCT creamer</li><li>Ceremonial matcha</li><li>Xanthan gum</li></ul></div>
+        <div class="nw-gifts"><b>Gift boxes</b><span class="chip">Ramadan</span><span class="chip">Office</span><span class="chip">Baking</span></div>
+      </div>
+    </div>
+
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="nw-more"><span class="t">View full case</span><span class="ic" aria-hidden="true">＋</span></button>
+    <div class="more" id="nw-more" hidden>
+    <div class="ledger-head"><h3>What I executed</h3><span class="label">Store, range, trust</span></div>
+    <div class="ledger">
+      <div class="group"><h3>Store build</h3><ul>
+        <li>Built nawaa.sa on Shopify for the Saudi market, in Arabic, right to left.</li>
+        <li>Moved the store to a completely new design built around the brand line: "Natural. Pure. Healthy."</li>
+        <li>Organised the range into three families, Monk Fruit, Stevia and Healthy Energy, so customers find the right sweetener fast.</li>
+      </ul></div>
+      <div class="group"><h3>Offer &amp; trust</h3><ul>
+        <li>Led with the promise that sells a sweetener: the taste of sugar, without the bitterness.</li>
+        <li>Put the USDA Organic and EU Organic certifications up front.</li>
+        <li>Added gift boxes for Ramadan, the office and baking, and set free shipping from 250 SAR to grow the basket.</li>
+      </ul></div>
+    </div>
+    </div>
+    <div class="bb-foot">
+      <p class="fine">This case is about the store and the brand; no sales figures are shown.</p>
+      <a class="btn" href="https://nawaa.sa/" target="_blank" rel="noopener">Visit nawaa.sa ↗</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- CASE 06 -->
 <section class="case" id="bb">
   <div class="in">
     <div class="case-top">
       <div>
-        <span class="label">Case 05 · <img class="flag" src="img/flags/us.svg" alt="United States flag" title="United States" width="20" height="15"> New York, USA · Dec 2026 – now</span>
+        <span class="label">Case 06 · <img class="flag" src="img/flags/us.svg" alt="United States flag" title="United States" width="20" height="15"> New York, USA · Dec 2026 – now</span>
         <h2>BlinkBuy<span>A US Shopify store for brand-name groceries and household goods at closeout prices</span></h2>
         <div class="chips"><span class="chip">US e-commerce</span><span class="chip">Shopify</span><span class="chip">Flash deals</span><span class="chip">Just launched</span></div>
       </div>
@@ -1318,12 +1400,12 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
 </section>
 
 
-<!-- CASE 06 -->
+<!-- CASE 07 -->
 <section class="case" id="eg">
   <div class="in">
     <div class="case-top">
       <div>
-        <span class="label">Case 06 · <img class="flag" src="img/flags/eg.svg" alt="Egypt flag" title="Egypt" width="20" height="15"> Alexandria, Egypt · 2025–2026</span>
+        <span class="label">Case 07 · <img class="flag" src="img/flags/eg.svg" alt="Egypt flag" title="Egypt" width="20" height="15"> Alexandria, Egypt · 2025–2026</span>
         <h2>Local brands<span>Video content for fashion, food, sports and retail brands in Alexandria</span></h2>
         <div class="chips"><span class="chip">Fashion retail</span><span class="chip">Food</span><span class="chip">Sports &amp; fitness</span><span class="chip">Retail destination</span><span class="chip">Reels &amp; social posts</span></div>
       </div>
