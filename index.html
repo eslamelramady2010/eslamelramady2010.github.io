@@ -525,21 +525,15 @@ img.flag{display:inline-block;width:1.45em;height:auto;aspect-ratio:4/3;object-f
 :root:not(#__g){--nw:#bef264;--nw-soft:rgba(190,242,100,.11)}
 #nw{--tone:var(--nw);--tone-soft:var(--nw-soft)}
 #go-nw .k{color:#bef264}
-.nw-brand{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr);gap:18px;align-items:stretch}
-.nw-hero{border-radius:18px;padding:26px 24px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;direction:rtl;text-align:right;
-  background:radial-gradient(120% 90% at 0% 0%,rgba(190,242,100,.22),transparent 60%),linear-gradient(160deg,#1b3a27,#132c1e 60%,#0b1a12);box-shadow:0 0 0 1px rgba(190,242,100,.25) inset,0 24px 50px -30px #000}
-.nw-hero b{font:800 clamp(30px,3.6vw,44px)/1.1 "Segoe UI",Tahoma,"Noto Sans Arabic",system-ui,sans-serif;color:#f3f7ea}
-.nw-hero span{font-size:16px;color:#cfe6a8}
-.nw-hero small{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:#bef264;direction:ltr;text-align:left}
-.nw-fams{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.nw-fam{border-radius:14px;padding:18px;background:rgba(14,16,34,.55);box-shadow:0 0 0 1px rgba(255,255,255,.08) inset;display:flex;flex-direction:column;gap:8px}
-.nw-fam h4{margin:0;font-size:17px;color:var(--ink)}
-.nw-fam h4 i{font-style:normal;display:block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--tone);margin-bottom:4px}
-.nw-fam ul{margin:0;padding:0;list-style:none;font-size:14px;line-height:1.5;color:var(--muted)}
-.nw-fam li::before{content:"· ";color:var(--tone)}
-.nw-gifts{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
-.nw-gifts b{color:var(--ink);font-weight:600;margin-right:4px}
-@media (max-width:860px){.nw-brand{grid-template-columns:1fr}.nw-fams{grid-template-columns:1fr}}
+
+
+/* ===== store recordings (tall shots + video) ===== */
+.gallery.tall .phone img,.gallery.tall .phone video{display:block;width:100%;aspect-ratio:1080/2242;height:auto;object-fit:cover;object-position:top;border-radius:35px;background:#000}
+.shot.vid .phone{cursor:pointer}
+.shot .rec{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:3;display:flex;align-items:center;gap:6px;white-space:nowrap;font:600 10px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(8,10,20,.72);backdrop-filter:blur(6px);padding:6px 10px;border-radius:999px;box-shadow:0 0 0 1px rgba(255,255,255,.14)}
+.shot .rec::before{content:"";width:7px;height:7px;border-radius:50%;background:#ef4444;box-shadow:0 0 8px #ef4444;animation:recblink 1.4s ease-in-out infinite}
+.shot.vid.paused .rec::before{animation:none;background:#9aa0b4;box-shadow:none}
+@keyframes recblink{50%{opacity:.25}}
 
 /* ===== compact layout ===== */
 .hl{color:#ffd54f;text-shadow:0 0 16px rgba(255,213,79,.45)}
@@ -1179,7 +1173,7 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
         <h2>House of Care<span>A 150+ product Shopify store for healthy, keto and sugar-free food in Jordan</span></h2>
         <div class="chips"><span class="chip">Healthy food DTC</span><span class="chip">Shopify</span><span class="chip">New design</span></div>
       </div>
-      <p class="lede">House of Care is a Jordanian healthy-food brand with six years of history that sells online only. I own the online store and its launch: building the Shopify store, getting the product data right, setting up WhatsApp ordering and planning the first ad campaigns. The store now runs on a completely new design: shop by category or by diet, from keto and low-carb to intermittent fasting, with next-day delivery across Jordan and free delivery over 30 JOD.</p>
+      <p class="lede">House of Care is a Jordanian healthy-food brand with six years of history that sells online only. I own the online store and its launch: building the Shopify store, getting the product data right, setting up WhatsApp ordering and planning the first ad campaigns. The store now runs on a completely new design built to sell: offer-led hero, bundles with the price per piece, deals with a live countdown, product reels, a sugar-savings calculator, Layan built into the site, readable nutrition on every product and a cart that pushes to free delivery over 30 JOD.</p>
     </div>
 
     <div class="kpis">
@@ -1189,14 +1183,18 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
       <div class="kpi"><span class="num">24h</span><small>delivery across Jordan on orders before 6 pm</small></div>
     </div>
 
-    <figure class="devices" aria-label="houseofcarejo.com on desktop and mobile">
-      <div class="stage"><div class="laptop">
-        <div class="lid"><div class="cam"></div><img src="img/hc-desktop.jpg" alt="House of Care store homepage on desktop: Arabic navigation, search and a matcha offer banner" loading="lazy"></div>
-        <div class="base"></div>
-      </div>
-      <div class="mobile"><div class="notch"></div><img src="img/hc-mobile.jpg" alt="House of Care store on mobile: matcha offer, free-delivery bar and product badges" loading="lazy"></div></div>
-      <figcaption>houseofcarejo.com, the first version of the Arabic storefront; the new design is live on the site</figcaption>
-    </figure>
+    <div class="gallery tall" aria-label="houseofcarejo.com new design on mobile">
+      <figure class="shot vid"><div class="phone"><video src="img/hoc/store-tour.mp4" poster="img/hoc/store-tour.jpg" muted loop playsinline preload="none" aria-label="Screen recording of houseofcarejo.com on mobile: offers, bundles, product reels, the sugar calculator, a product page and the cart"></video><span class="rec">Screen recording</span></div><figcaption><b>Live store tour</b>Real screen recording of the new design</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/hoc/offers.jpg" alt="Homepage hero slider with a matcha offer: two packs for 10 JOD instead of 12" loading="lazy" width="540" height="1121"></div><figcaption><b>Offer-led hero</b>Every slide is a deal with one-tap ordering</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/hoc/trust-layan.jpg" alt="Trust row: delivery within 24 hours, free delivery over 30 JOD and cash on delivery, with Layan offering help" loading="lazy" width="540" height="1121"></div><figcaption><b>Trust up front</b>24h delivery, free over 30 JOD, cash on delivery</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/hoc/countdown.jpg" alt="Limited-time matcha offer with a live countdown in days, hours, minutes and seconds" loading="lazy" width="540" height="1121"></div><figcaption><b>Deals with a clock</b>Limited-time offers with a live countdown</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/hoc/bundles.jpg" alt="Bundle offer card: three bottles for 15 JOD instead of 18, with the price per piece and an Ask Layan prompt" loading="lazy" width="540" height="1121"></div><figcaption><b>Bundles that grow the basket</b>Price per piece shown, Layan one tap away</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/hoc/reels.jpg" alt="Product reels section: short videos of products, titled see it before you order" loading="lazy" width="540" height="1121"></div><figcaption><b>See it before you order</b>Short product reels right on the homepage</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/hoc/sugar-calc.jpg" alt="Sugar calculator showing 5.8 kg less sugar and 23,360 fewer calories a year, with the recommended product" loading="lazy" width="540" height="1121"></div><figcaption><b>Sugar-savings calculator</b>Turns a habit into a yearly number</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/hoc/product.jpg" alt="Almond flour product page with a Nutri-Score C badge, price, quantity, add to cart and buy now" loading="lazy" width="540" height="1121"></div><figcaption><b>Product page</b>Nutri-Score, quantity and buy-now in one view</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/hoc/nutrition.jpg" alt="Arabic nutrition facts table and a Nutri-Score scale from A to E on the product page" loading="lazy" width="540" height="1121"></div><figcaption><b>Nutrition you can read</b>Arabic nutrition facts and Nutri-Score A to E</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/hoc/cart.jpg" alt="Cart drawer with a free-delivery progress bar, quantity controls and add-ons to reach free delivery" loading="lazy" width="540" height="1121"></div><figcaption><b>Cart that sells</b>Free-delivery progress bar and one-tap add-ons</figcaption></figure>
+    </div>
 
     <button class="more-btn" type="button" aria-expanded="false" aria-controls="hc-more"><span class="t">View full case</span><span class="ic" aria-hidden="true">＋</span></button>
     <div class="more" id="hc-more" hidden>
@@ -1214,16 +1212,16 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
         <li>Checked every live product page on desktop and mobile after each fix.</li>
       </ul></div>
       <div class="group"><h3>Conversion &amp; messaging</h3><ul>
-        <li>Built Layan, an AI assistant that answers Click-to-WhatsApp ad leads, sells and sends order updates (see Case 04).</li>
+        <li>Built Layan, an AI assistant that answers Click-to-WhatsApp ad leads, sells and sends order updates (see Case 04), and put her on the site too: "Not sure what to pick? Ask me" on offers and product pages.</li>
         <li>Planned a second WhatsApp number for broadcast campaigns to customer lists.</li>
       </ul></div>
       <div class="group"><h3>Launch &amp; growth</h3><ul>
         <li>Planned the first Meta campaigns: Sales objective with broad targeting, then retargeting from week two.</li>
         <li>Produced pre-launch content, including AI-generated product videos with Arabic voiceover.</li>
-        <li>Moved the store to a completely new design: shop by category or by diet, best deals, FAQ and blog guides on the homepage.</li>
+        <li>Moved the store to a completely new design: offer-led hero, bundle and countdown deals, product reels, a sugar-savings calculator, and a cart with a free-delivery progress bar and one-tap add-ons.</li>
       </ul></div>
     </div>
-    <p class="fine">The store has just launched, so there are no sales figures to show yet. This case is about the build.</p>
+    <p class="fine">No sales figures are shown here; this case is about the build. The screens and the tour are real recordings of houseofcarejo.com on mobile.</p>
     </div>
   </div>
 </section>
@@ -1293,47 +1291,59 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
     <div class="case-top">
       <div>
         <span class="label">Case 05 · <img class="flag" src="img/flags/sa.svg" alt="Saudi Arabia flag" title="Saudi Arabia" width="20" height="15"> Riyadh, KSA · 2026 – now</span>
-        <h2>Nawaa Naturals<span>A Saudi Shopify store for natural, sugar-free sweeteners, on a completely new design</span></h2>
+        <h2>Nawaa Naturals<span>A Saudi Shopify store that sells the switch from sugar with interactive tools</span></h2>
         <div class="chips"><span class="chip">Healthy food DTC</span><span class="chip">Shopify</span><span class="chip">Saudi Arabia</span><span class="chip">New design</span></div>
       </div>
-      <p class="lede">Nawaa Naturals (<bdi lang="ar">نواة الطبيعة</bdi>) sells natural, sugar-free sweeteners in Saudi Arabia: monk fruit, stevia and a Healthy Energy line, with the taste of sugar and none of the bitterness. I built the Arabic Shopify store around one simple promise, "Natural. Pure. Healthy.", organised the range into three clear families, added gift boxes for the moments people buy for, put the organic certifications up front and set free shipping from 250 SAR.</p>
+      <p class="lede">Nawaa Naturals (<bdi lang="ar">نواة الطبيعة</bdi>) sells natural, sugar-free sweeteners in Saudi Arabia: monk fruit, stevia and a Healthy Energy line. A sweetener has to be understood before it is bought, so I built the Arabic Shopify store and its new design to explain and sell at the same time: a slider that shows the difference against sugar, calculators for the sugar and calories you save, a recipe swap calculator, a sweetening quiz, the price framed per cup, pack tiers that grow the basket, and Tabby and Tamara at checkout.</p>
     </div>
 
     <div class="kpis">
-      <div class="kpi"><span class="num">3</span><small>product families: Monk Fruit, Stevia, Healthy Energy</small></div>
-      <div class="kpi"><span class="num">2</span><small>organic certifications shown up front: USDA and EU</small></div>
-      <div class="kpi"><span class="num">3</span><small>gift boxes: Ramadan, office and baking</small></div>
-      <div class="kpi"><span class="num">250</span><small>SAR free-shipping threshold across Saudi Arabia</small></div>
+      <div class="kpi"><span class="num">10</span><small>natural products in 3 families: Monk Fruit, Stevia, Healthy Energy</small></div>
+      <div class="kpi"><span class="num">6</span><small>interactive tools that sell the switch from sugar</small></div>
+      <div class="kpi"><span class="num">0.26</span><small>SAR per cup: the price framed per cup, not per pack</small></div>
+      <div class="kpi"><span class="num">10%</span><small>off plus free shipping when you take 5 packs</small></div>
     </div>
 
-    <div class="nw-brand" aria-label="Nawaa Naturals brand and range">
-      <div class="nw-hero"><small>nawaa.sa</small><b>طبيعي. نقي. صحي.</b><span>بطعم السكر وبدون مرارة</span></div>
-      <div class="nw-fams">
-        <div class="nw-fam"><h4><i>Family 01</i>Monk Fruit</h4><ul><li>Pure monk fruit extract, 20 g</li><li>Organic monk fruit + erythritol, 1 kg and 2 kg</li></ul></div>
-        <div class="nw-fam"><h4><i>Family 02</i>Stevia</h4><ul><li>Stevia drops, 10 ml</li><li>Natural, zero-sugar sweetening</li></ul></div>
-        <div class="nw-fam"><h4><i>Family 03</i>Healthy Energy</h4><ul><li>MCT creamer</li><li>Ceremonial matcha</li><li>Xanthan gum</li></ul></div>
-        <div class="nw-gifts"><b>Gift boxes</b><span class="chip">Ramadan</span><span class="chip">Office</span><span class="chip">Baking</span></div>
-      </div>
+    <div class="gallery tall" aria-label="nawaa.sa new design on mobile">
+      <figure class="shot vid"><div class="phone"><video src="img/nawaa/home-tour.mp4" poster="img/nawaa/home-tour.jpg" muted loop playsinline preload="none" aria-label="Screen recording of the nawaa.sa homepage on mobile"></video><span class="rec">Screen recording</span></div><figcaption><b>Homepage tour</b>Real screen recording of the new design</figcaption></figure>
+      <figure class="shot vid"><div class="phone"><video src="img/nawaa/product-tour.mp4" poster="img/nawaa/product-tour.jpg" muted loop playsinline preload="none" aria-label="Screen recording of a nawaa.sa product page on mobile"></video><span class="rec">Screen recording</span></div><figcaption><b>Product page tour</b>Sizes, bundles, calculators and recipes</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/nawaa/compare.jpg" alt="Natural. Pure. Healthy. section with a before-and-after slider: with Nawaa 0 calories and 0 glycemic index, with sugar 32 calories and 65" loading="lazy" width="540" height="1121"></div><figcaption><b>With vs without sugar</b>A slider that shows the difference</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/nawaa/ingredients.jpg" alt="Ingredient explorer: pick stevia, monk fruit or allulose and the fruit opens to show its benefits" loading="lazy" width="540" height="1121"></div><figcaption><b>Ingredient explorer</b>Tap a source, see what is inside</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/nawaa/gift-box.jpg" alt="Baking gift box at 180 SAR instead of 260, saving 80, with its contents" loading="lazy" width="540" height="1121"></div><figcaption><b>Gift boxes</b>Ramadan, office and baking boxes</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/nawaa/bundles.jpg" alt="Product page: 1 kg for 65 SAR or 2 kg marked best value, and tiers of 1, 3 for 5% off and 5 for 10% off with free shipping" loading="lazy" width="540" height="1121"></div><figcaption><b>Sizes and pack tiers</b>3 for 5% off, 5 for 10% off and free shipping</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/nawaa/savings.jpg" alt="Yearly savings slider: cups per day gives days the pack lasts, calories and kilograms of sugar saved, plus Tabby, Tamara and card logos" loading="lazy" width="540" height="1121"></div><figcaption><b>Savings per year</b>Price per cup, Tabby and Tamara</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/nawaa/swap-calc.jpg" alt="Recipe swap calculator: 100 g of sugar becomes 67 g of monk fruit, saving about 400 calories" loading="lazy" width="540" height="1121"></div><figcaption><b>Recipe swap calculator</b>100 g sugar = 67 g monk fruit</figcaption></figure>
+      <figure class="shot"><div class="phone"><img src="img/nawaa/recipes.jpg" alt="Recipe book pop-up for the organic monk fruit product with three recipes" loading="lazy" width="540" height="1121"></div><figcaption><b>A recipe book per product</b>Ideas that get the pack used and reordered</figcaption></figure>
     </div>
 
     <button class="more-btn" type="button" aria-expanded="false" aria-controls="nw-more"><span class="t">View full case</span><span class="ic" aria-hidden="true">＋</span></button>
     <div class="more" id="nw-more" hidden>
-    <div class="ledger-head"><h3>What I executed</h3><span class="label">Store, range, trust</span></div>
+    <div class="ledger-head"><h3>What I executed</h3><span class="label">Store, tools, conversion, trust</span></div>
     <div class="ledger">
-      <div class="group"><h3>Store build</h3><ul>
-        <li>Built nawaa.sa on Shopify for the Saudi market, in Arabic, right to left.</li>
-        <li>Moved the store to a completely new design built around the brand line: "Natural. Pure. Healthy."</li>
-        <li>Organised the range into three families, Monk Fruit, Stevia and Healthy Energy, so customers find the right sweetener fast.</li>
+      <div class="group"><h3>Store &amp; design</h3><ul>
+        <li>Built nawaa.sa on Shopify in Arabic, right to left, then moved it to a completely new design.</li>
+        <li>Branded preloader, an 8-slide hero and the range in three families: Monk Fruit, Stevia and Healthy Energy.</li>
+        <li>A product reel for every product ("See it before you order") and a recipe book with every product.</li>
       </ul></div>
-      <div class="group"><h3>Offer &amp; trust</h3><ul>
-        <li>Led with the promise that sells a sweetener: the taste of sugar, without the bitterness.</li>
-        <li>Put the USDA Organic and EU Organic certifications up front.</li>
-        <li>Added gift boxes for Ramadan, the office and baking, and set free shipping from 250 SAR to grow the basket.</li>
+      <div class="group"><h3>Interactive selling tools</h3><ul>
+        <li>A with-vs-without-sugar slider: 0 calories and 0 glycemic index against sugar's 32 and 65.</li>
+        <li>Savings calculators: spoons per cup gives the calories saved in a year; cups per day gives how long a pack lasts and the sugar saved.</li>
+        <li>A recipe swap calculator (100 g sugar = 67 g monk fruit), a 4-question sweetening-plan quiz and an ingredient explorer for monk fruit, stevia and allulose.</li>
+      </ul></div>
+      <div class="group"><h3>Conversion &amp; basket size</h3><ul>
+        <li>Size picker with the 2 kg marked "best value", and pack tiers: 3 for 5% off, 5 for 10% off plus free shipping.</li>
+        <li>Price framed per cup (about 0.26 SAR) and how many months a pack lasts, with an estimated delivery date and a sticky add-to-cart bar.</li>
+        <li>Tabby and Tamara in 4 interest-free payments, plus mada, STC Pay, Visa and Mastercard; gift boxes priced below their items (180 SAR instead of 260).</li>
+      </ul></div>
+      <div class="group"><h3>Trust &amp; education</h3><ul>
+        <li>USDA Organic and EU Organic up front, a nutrition grade and a full nutrition facts label.</li>
+        <li>A "free from" panel: no sugar, no calories, no gluten, no lactose.</li>
+        <li>Product tabs for nutrition, recipes, comparison and questions, so every doubt has an answer on the page.</li>
       </ul></div>
     </div>
     </div>
     <div class="bb-foot">
-      <p class="fine">This case is about the store and the brand; no sales figures are shown.</p>
+      <p class="fine">No sales figures are shown here. The screens and tours are real recordings of nawaa.sa on mobile.</p>
       <a class="btn" href="https://nawaa.sa/" target="_blank" rel="noopener">Visit nawaa.sa ↗</a>
     </div>
   </div>
@@ -1798,6 +1808,18 @@ document.querySelectorAll('.more-btn').forEach(function(b){
 <script>
 (function(){var box=document.querySelector('#bb .bb-cd');if(!box)return;var t=5*3600+42*60+17,q=function(k){return box.querySelector('[data-cd="'+k+'"]')},p=function(n){return(n<10?'0':'')+n};
 setInterval(function(){t=t>0?t-1:5*3600+42*60+17;q('h').textContent=p(Math.floor(t/3600));q('m').textContent=p(Math.floor(t%3600/60));q('s').textContent=p(t%60)},1000)})();
+</script>
+
+<script>
+(function(){var vs=[].slice.call(document.querySelectorAll('.shot.vid video'));if(!vs.length)return;
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function play(v){var f=v.closest('.shot');if(v.dataset.user==='off')return;var p=v.play();if(p&&p.catch)p.catch(function(){f.classList.add('paused')});f.classList.remove('paused')}
+function stop(v){v.pause();v.closest('.shot').classList.add('paused')}
+vs.forEach(function(v){var f=v.closest('.shot');f.classList.add('paused');if(reduce)v.dataset.user='off';
+ f.querySelector('.phone').addEventListener('click',function(){if(v.paused){v.dataset.user='on';play(v)}else{v.dataset.user='off';stop(v)}});});
+if(!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting&&e.intersectionRatio>=.5){play(v)}else if(!v.paused){v.pause();v.closest('.shot').classList.add('paused')}})},{threshold:[0,.5]});
+vs.forEach(function(v){io.observe(v)});})();
 </script>
 </body>
 </html>
