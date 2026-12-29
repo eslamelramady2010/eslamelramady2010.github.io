@@ -186,8 +186,9 @@ a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .lp-body p{font-size:13.5px;line-height:1.45}
 .lp-nums{display:flex;flex-wrap:wrap;gap:4px 10px;white-space:nowrap;font-size:12.5px;color:var(--muted);margin-top:auto;border-top:1px solid var(--line);padding-top:8px}
 .lp-nums b{color:var(--ink);font-weight:500}
-.hero .index{grid-template-columns:repeat(4,minmax(0,1fr))}
-@media (max-width:980px){.lp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero .index{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero .index{grid-template-columns:repeat(5,minmax(0,1fr))}
+.hero .index .big{font-size:clamp(20px,2.2vw,25px)}
+@media (max-width:980px){.lp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero .index{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .index a:nth-child(5){grid-column:1/-1}}
 @media (max-width:640px){.lp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .index{grid-template-columns:minmax(0,1fr)}.eg-top{grid-template-columns:minmax(0,1fr)}}
 
 
@@ -351,6 +352,7 @@ section,footer,.proof{position:relative}
 .proof{background:rgba(255,255,255,.03);border-block:1px solid var(--line);backdrop-filter:blur(6px)}
 .group,.panel,.lp,.svc,.creator,.cstats div,.kpi,.skill-grid div,.gv,.next a{background:rgba(14,16,34,.55)!important;border:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .kpi{border-radius:12px;padding:16px}
+.kpis .kpi{padding:16px;border-left:1px solid var(--line)}
 .giveaways{background:rgba(10,12,26,.6);border:1px solid rgba(236,201,143,.22);box-shadow:0 0 60px -30px rgba(236,201,143,.5) inset}
 .catalog{box-shadow:0 0 0 1px rgba(196,160,255,.35),0 0 50px -12px rgba(150,90,255,.6)}
 .index a{background:rgba(255,255,255,.03);border-color:rgba(255,255,255,.12)!important;backdrop-filter:blur(6px)}
@@ -405,6 +407,36 @@ footer .in{border-top-color:var(--line)}
 .snd{background:rgba(10,12,26,.7);border-color:rgba(190,170,255,.35);box-shadow:0 0 24px -6px rgba(150,120,255,.7)}
 @media (prefers-reduced-motion:reduce){.svc::before,.lp::before{animation:none}}
 
+
+
+/* ===== AI assistant case ===== */
+:root{--ai:#0e7490;--ai-soft:#e0f6fa}
+:root:not(#__g){--ai:#67e8f9;--ai-soft:rgba(103,232,249,.12)}
+#ai{--tone:var(--ai);--tone-soft:var(--ai-soft)}
+#go-ai .k{color:#67e8f9}
+.ai-screen{aspect-ratio:9/19.5;border-radius:35px;overflow:hidden;background:#0b141a;display:flex;flex-direction:column;direction:rtl;font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",system-ui,sans-serif;color:#e9edef;text-align:right}
+.ai-bar{display:flex;align-items:center;gap:8px;padding:32px 12px 8px;background:#1f2c34;flex:none}
+.ai-av{width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;background:linear-gradient(135deg,#67e8f9,#a78bfa);box-shadow:0 0 12px -2px rgba(103,232,249,.7)}
+.ai-av svg{width:15px;height:15px;fill:#04121a}
+.ai-who{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.ai-who b{font-size:12.5px;font-weight:600}
+.ai-who small{font-size:9.5px;color:#7fe3c4}
+.ai-msgs{flex:1;display:flex;flex-direction:column;gap:6px;padding:10px 9px;overflow:hidden;background:radial-gradient(120% 60% at 50% 0%,rgba(103,232,249,.06),transparent 70%),#0b141a}
+.ai-b{max-width:84%;padding:6px 8px;border-radius:9px;font-size:11px;line-height:1.5}
+.ai-b.l{align-self:flex-start;background:#202c33;border-top-right-radius:2px}
+.ai-b.c{align-self:flex-end;background:#005c4b;border-top-left-radius:2px}
+.ai-card{align-self:flex-start;width:84%;background:#202c33;border-radius:9px;padding:6px;display:grid;grid-template-columns:34px minmax(0,1fr);gap:5px 7px;font-size:10.5px;line-height:1.35}
+.ai-th{width:34px;height:34px;border-radius:7px;background:linear-gradient(135deg,hsl(var(--h) 55% 55%),hsl(calc(var(--h) + 35) 55% 28%));display:grid;place-items:center}
+.ai-th svg{width:16px;height:16px;fill:none;stroke:rgba(255,255,255,.85);stroke-width:1.6}
+.ai-card b{display:block;font-weight:600}
+.ai-card span{color:#67e8f9;font-weight:600}
+.ai-btns{grid-column:1/-1;display:flex;gap:4px}
+.ai-btns em{flex:1;font-style:normal;text-align:center;font-size:9.5px;padding:4px 2px;border-radius:6px;background:rgba(103,232,249,.13);color:#a5f0fb}
+.ai-sys{align-self:center;font-size:9.5px;line-height:1.4;padding:4px 9px;border-radius:8px;background:#182229;color:#8fd9e6;text-align:center;max-width:94%;box-shadow:0 0 0 1px rgba(103,232,249,.18) inset}
+.ai-in{flex:none;display:flex;align-items:center;gap:6px;padding:7px 9px 14px}
+.ai-in span{flex:1;height:26px;border-radius:13px;background:#1f2c34;font-size:10px;color:#8696a0;display:flex;align-items:center;padding:0 10px}
+.ai-in i{width:26px;height:26px;border-radius:50%;background:#00a884;flex:none}
+.ai-demo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
 
 /* ===== compact layout ===== */
 .hl{color:#ffd54f;text-shadow:0 0 16px rgba(255,213,79,.45)}
@@ -475,7 +507,7 @@ html.js .hero h1 .ln{display:block;opacity:0;transform:translateY(40px);filter:b
 html.js .hero h1 .ln:nth-child(2){animation-delay:.12s}
 html.js .hero .label,html.js .hero .pitch,html.js .hero .contact,html.js .hero .cta,html.js .hero .index a{opacity:0;animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) forwards}
 html.js .hero .label{animation-delay:.05s} html.js .hero .pitch{animation-delay:.35s} html.js .hero .contact{animation-delay:.45s} html.js .hero .cta{animation-delay:.55s}
-html.js .hero .index a:nth-child(1){animation-delay:.65s} html.js .hero .index a:nth-child(2){animation-delay:.75s} html.js .hero .index a:nth-child(3){animation-delay:.85s} html.js .hero .index a:nth-child(4){animation-delay:.95s}
+html.js .hero .index a:nth-child(1){animation-delay:.65s} html.js .hero .index a:nth-child(2){animation-delay:.75s} html.js .hero .index a:nth-child(3){animation-delay:.85s} html.js .hero .index a:nth-child(4){animation-delay:.95s} html.js .hero .index a:nth-child(5){animation-delay:1.05s}
 @keyframes rise{to{opacity:1;transform:none;filter:blur(0)}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 .hero{position:relative;overflow:hidden}
@@ -722,7 +754,8 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
       <a href="#aw" id="go-aw"><span class="k">01 · Riyadh · 2022–2025</span><span class="big">Adventure World</span><small>Game rentals &amp; events · ≈ SAR 1.5M sales in six months</small></a>
       <a href="#lx" id="go-lx"><span class="k">02 · UAE · 2023–2025</span><span class="big">Luxuria Rent Car</span><small>Car rental · 200-car fleet full in peak seasons</small></a>
       <a href="#hc" id="go-hc"><span class="k">03 · Jordan → KSA · 2026–now</span><span class="big">House of Care</span><small>Healthy food · 150+ product Shopify store</small></a>
-      <a href="#eg" id="go-eg"><span class="k">04 · Alexandria · 2025–2026</span><span class="big">Local brands</span><small>Fashion, food, sports &amp; retail · video content</small></a>
+      <a href="#ai" id="go-ai"><span class="k">04 · AI product · 2026</span><span class="big">Layan AI assistant</span><small>Answers, sells &amp; hands off on WhatsApp, 24/7</small></a>
+      <a href="#eg" id="go-eg"><span class="k">05 · Alexandria · 2025–2026</span><span class="big">Local brands</span><small>Fashion, food, sports &amp; retail · video content</small></a>
     </nav>
   </div>
 </section>
@@ -1075,7 +1108,7 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
         <li>Checked every live product page on desktop and mobile after each fix.</li>
       </ul></div>
       <div class="group"><h3>Conversion &amp; messaging</h3><ul>
-        <li>Set up a WhatsApp chatbot that answers Click-to-WhatsApp ad leads and sends order updates.</li>
+        <li>Built Layan, an AI assistant that answers Click-to-WhatsApp ad leads, sells and sends order updates (see Case 04).</li>
         <li>Planned a second WhatsApp number for broadcast campaigns to customer lists.</li>
       </ul></div>
       <div class="group"><h3>Launch &amp; growth</h3><ul>
@@ -1091,11 +1124,65 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
 
 
 <!-- CASE 04 -->
+<section class="case" id="ai">
+  <div class="in">
+    <div class="case-top">
+      <div>
+        <span class="label">Case 04 · AI product · 2026</span>
+        <h2>Layan<span>An AI sales assistant I built from scratch: it answers, sells and hands off, 24/7</span></h2>
+        <div class="chips"><span class="chip">AI sales assistant</span><span class="chip">WhatsApp</span><span class="chip">Live store data</span><span class="chip">Built from scratch</span></div>
+      </div>
+      <p class="lede">Layan is the AI assistant I designed and built from scratch for House of Care, and the base of Leen, the version I offer to other brands. She talks to customers in Arabic on WhatsApp, recommends products from the live store, builds the cart, nudges toward free delivery and confirms the order. When a person is needed, she hands over. She does the job of a team of chat moderators, with more consistent answers, at zero added cost to the business.</p>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi"><span class="num">0</span><small>added cost to the business</small></div>
+      <div class="kpi"><span class="num">24/7</span><small>instant replies in Arabic, no shifts or waiting</small></div>
+      <div class="kpi"><span class="num">1</span><small>assistant doing a moderation team's job, with more consistent answers</small></div>
+      <div class="kpi"><span class="num">100%</span><small>designed and built by me, from scratch</small></div>
+    </div>
+
+    <div class="gallery" aria-label="Sample Layan conversations">
+      <figure class="shot"><div class="phone"><div class="ai-screen" role="img" aria-label="Sample chat: a customer asks for a sugar substitute for coffee; Layan replies with two product cards, then declines to give medical advice and offers the nutrition facts instead."><div class="ai-bar"><span class="ai-av"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></span><span class="ai-who"><b>ليان · House of Care</b><small>متصلة الآن</small></span></div><div class="ai-msgs"><div class="ai-b c">مرحبا، بدي بديل سكر للقهوة</div><div class="ai-b l">أهلين! هدول أكثر بديلين بيطلبوهم للقهوة:</div><div class="ai-card"><i class="ai-th" style="--h:150"><svg viewBox="0 0 24 24"><path d="M5 19c0-9 6-14 14-14 0 8-5 14-14 14Z"/><path d="M5 19 13 11"/></svg></i><div><b>محلّي فاكهة الراهب 250 غ</b><span>4.50 د.أ</span></div><div class="ai-btns"><em>أضف للسلة</em><em>عرض المنتج</em></div></div><div class="ai-card"><i class="ai-th" style="--h:195"><svg viewBox="0 0 24 24"><path d="M5 19c0-9 6-14 14-14 0 8-5 14-14 14Z"/><path d="M5 19 13 11"/></svg></i><div><b>محلّي جوستيفيا 50 ظرف</b><span>4.00 د.أ</span></div><div class="ai-btns"><em>أضف للسلة</em><em>عرض المنتج</em></div></div><div class="ai-b c">الراهب مناسب لمرضى السكري؟</div><div class="ai-b l">ما بقدر أعطي نصيحة طبية، الأفضل تسأل طبيبك. بس بقدر أبعتلك المكونات والقيم الغذائية للمنتج.</div></div><div class="ai-in"><span>اكتب رسالة</span><i></i></div></div></div><figcaption><b>Recommends from the live store</b>Product cards instead of links, and no medical advice</figcaption></figure>
+      <figure class="shot"><div class="phone"><div class="ai-screen" role="img" aria-label="Sample chat: Layan adds the product to the cart, shows how much is left for free delivery and suggests an add-on, which the customer adds."><div class="ai-bar"><span class="ai-av"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></span><span class="ai-who"><b>ليان · House of Care</b><small>متصلة الآن</small></span></div><div class="ai-msgs"><div class="ai-b c">بدي الراهب 250 غ</div><div class="ai-b l">تمام، أضفته لسلتك ✅</div><div class="ai-sys">سلتك: 4.50 د.أ</div><div class="ai-b l">باقيلك 25.50 د.أ وبيصير التوصيل مجاني 🚚 بتحب تضيف معه:</div><div class="ai-card"><i class="ai-th" style="--h:35"><svg viewBox="0 0 24 24"><path d="M5 19c0-9 6-14 14-14 0 8-5 14-14 14Z"/><path d="M5 19 13 11"/></svg></i><div><b>محلّي الألولوز 500 غ</b><span>8.00 د.أ</span></div><div class="ai-btns"><em>أضف للسلة</em></div></div><div class="ai-b c">ضيف الألولوز</div><div class="ai-b l">تم ✅ صار مجموع سلتك 12.50 د.أ</div></div><div class="ai-in"><span>اكتب رسالة</span><i></i></div></div></div><figcaption><b>Builds the cart and sells more</b>Shows what's left for free delivery and suggests an add-on</figcaption></figure>
+      <figure class="shot"><div class="phone"><div class="ai-screen" role="img" aria-label="Sample chat: Layan collects the delivery details, confirms the order, alerts the team in the store and on WhatsApp, then hands the chat to a human when asked."><div class="ai-bar"><span class="ai-av"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></span><span class="ai-who"><b>ليان · House of Care</b><small>متصلة الآن</small></span></div><div class="ai-msgs"><div class="ai-b l">الدفع عند الاستلام. ابعتلي اسمك وعنوانك ورقم تلفونك وبثبّتلك الطلب</div><div class="ai-b c">سارة · عمّان، خلدا · <bdi dir="ltr" style="white-space:nowrap">079 ••• ••••</bdi></div><div class="ai-b l">تم تأكيد طلبك ✅ وبتوصلك رسالة مع كل تحديث على الطلب.</div><div class="ai-sys">طلب جديد ← المتجر + واتساب الفريق</div><div class="ai-b c">بدي أحكي مع حدا من الفريق</div><div class="ai-b l">أكيد! حوّلتك لزميلتي من خدمة العملاء، وهي رح تكمل معك هون.</div><div class="ai-sys">تم التحويل لموظف · ليان متوقفة لهذه المحادثة</div></div><div class="ai-in"><span>اكتب رسالة</span><i></i></div></div></div><figcaption><b>Closes the order, then hands off</b>Alerts the team in the store and on WhatsApp</figcaption></figure>
+    </div>
+
+    <div class="ledger-head"><h3>What Layan does</h3><span class="label">Sells, serves, works with the team</span></div>
+    <div class="ledger">
+      <div class="group"><h3>Sells</h3><ul>
+        <li>Shows product cards with the photo, price and buttons inside the chat, instead of sending links.</li>
+        <li>Builds the cart and takes the order in the chat, then confirms it.</li>
+        <li>Suggests the right add-on to reach free delivery.</li>
+      </ul></div>
+      <div class="group"><h3>Serves</h3><ul>
+        <li>Replies instantly in Arabic, day and night, in the brand's tone.</li>
+        <li>Pulls products and prices from the live store, so she never makes up a price.</li>
+        <li>Tells customers where their order is.</li>
+      </ul></div>
+      <div class="group"><h3>Works with the team</h3><ul>
+        <li>Sends every new order to the store and to the team's WhatsApp at the same time.</li>
+        <li>Hands the chat to a person when needed, and stays quiet for that customer.</li>
+      </ul></div>
+      <div class="group"><h3>Safe &amp; controlled</h3><ul>
+        <li>Brand guardrails: no medical advice, no invented prices, no promises the brand can't keep.</li>
+        <li>Owner controls: switch her on or off and change her tone and alerts, no code needed.</li>
+      </ul></div>
+    </div>
+    <div class="ai-demo">
+      <p class="fine">Sample chats use House of Care's real products and prices. The model, prompts and setup stay private.</p>
+      <a class="btn" href="https://wa.me/201044344356?text=Hi%20Eslam%2C%20I%27d%20like%20a%20demo%20of%20Layan" target="_blank" rel="noopener">Ask for a live demo ↗</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- CASE 05 -->
 <section class="case" id="eg">
   <div class="in">
     <div class="case-top">
       <div>
-        <span class="label">Case 04 · Alexandria, Egypt · 2025–2026</span>
+        <span class="label">Case 05 · Alexandria, Egypt · 2025–2026</span>
         <h2>Local brands<span>Video content for fashion, food, sports and retail brands in Alexandria</span></h2>
         <div class="chips"><span class="chip">Fashion retail</span><span class="chip">Food</span><span class="chip">Sports &amp; fitness</span><span class="chip">Retail destination</span><span class="chip">Reels &amp; social posts</span></div>
       </div>
@@ -1198,10 +1285,10 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
       </div>
       <div class="svc">
         <span class="n num">04</span>
-        <h3>WhatsApp &amp; lead handling</h3>
-        <p>Click-to-WhatsApp ads and a chatbot that answers every lead, plus order updates and broadcasts.</p>
-        <p class="tools">WhatsApp Cloud API · Chatbots</p>
-        <a href="#hc" class="proof-link">See it in House of Care →</a>
+        <h3>AI chat assistant &amp; WhatsApp</h3>
+        <p>An AI assistant that answers, sells and hands off on WhatsApp 24/7, plus Click-to-WhatsApp ads and broadcasts.</p>
+        <p class="tools">AI agents · WhatsApp Cloud API · Click-to-WhatsApp</p>
+        <a href="#ai" class="proof-link">See Layan →</a>
       </div>
       <div class="svc">
         <span class="n num">05</span>
