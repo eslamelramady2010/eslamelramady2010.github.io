@@ -421,7 +421,7 @@ footer .in{border-top-color:var(--line)}
 .ai-who{display:flex;flex-direction:column;line-height:1.25;min-width:0}
 .ai-who b{font-size:12.5px;font-weight:600}
 .ai-who small{font-size:9.5px;color:#7fe3c4}
-.ai-msgs{flex:1;display:flex;flex-direction:column;gap:6px;padding:10px 9px;overflow:hidden;background:radial-gradient(120% 60% at 50% 0%,rgba(103,232,249,.06),transparent 70%),#0b141a}
+.ai-msgs{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:10px 9px;overflow:hidden;background:radial-gradient(120% 60% at 50% 0%,rgba(103,232,249,.06),transparent 70%),#0b141a}
 .ai-b{max-width:84%;padding:6px 8px;border-radius:9px;font-size:11px;line-height:1.5}
 .ai-b.l{align-self:flex-start;background:#202c33;border-top-right-radius:2px}
 .ai-b.c{align-self:flex-end;background:#005c4b;border-top-left-radius:2px}
@@ -436,6 +436,31 @@ footer .in{border-top-color:var(--line)}
 .ai-in{flex:none;display:flex;align-items:center;gap:6px;padding:7px 9px 14px}
 .ai-in span{flex:1;height:26px;border-radius:13px;background:#1f2c34;font-size:10px;color:#8696a0;display:flex;align-items:center;padding:0 10px}
 .ai-in i{width:26px;height:26px;border-radius:50%;background:#00a884;flex:none}
+.ai-nm{display:block;font-size:9.5px;font-weight:700;color:#25d366;margin-bottom:1px}
+.ai-av.hc{background:linear-gradient(135deg,#7fe7ad,#1f8a55)}
+.ai-sum{align-self:flex-start;width:86%;background:#202c33;border-radius:9px;padding:7px 8px;font-size:10px;line-height:1.5}
+.ai-sum b.t{display:block;font-size:10.5px;margin-bottom:3px;color:#a5f0fb}
+.ai-sum div{display:flex;justify-content:space-between;gap:6px;border-bottom:1px dashed rgba(255,255,255,.08);padding:1.5px 0}
+.ai-sum div:last-child{border:0}
+.ai-sum div span:last-child{white-space:nowrap;color:#d6dde1}
+.ai-sum .tot span{font-weight:700;color:#67e8f9!important}
+.ai-link{align-self:flex-start;width:86%;background:#202c33;border-radius:9px;overflow:hidden;font-size:10px}
+.ai-link i{display:block;height:46px;background:linear-gradient(135deg,#f5c16c,#c4692f 60%,#5b2b16)}
+.ai-link b{display:block;padding:5px 8px 0;font-size:10.5px}
+.ai-link small{display:block;padding:0 8px 5px;color:#8696a0;direction:ltr;text-align:right}
+.ai-link em{display:block;font-style:normal;text-align:center;padding:5px;border-top:1px solid rgba(255,255,255,.08);color:#53bdeb}
+.ai-lock{aspect-ratio:9/19.5;border-radius:35px;overflow:hidden;direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",system-ui,sans-serif;color:#fff;
+  background:radial-gradient(120% 70% at 80% 0%,#6d4bd8 0%,transparent 60%),radial-gradient(100% 60% at 0% 100%,#0e8a7a 0%,transparent 60%),#120f2b;display:flex;flex-direction:column;padding:38px 10px 14px;gap:7px}
+.ai-lock .tm{text-align:center;font-size:44px;font-weight:600;line-height:1;letter-spacing:.5px;direction:ltr}
+.ai-lock .dt{text-align:center;font-size:11px;opacity:.85;margin:-2px 0 10px}
+.ai-lock .hd{font-size:10px;opacity:.7;padding-inline:4px}
+.ai-ntf{display:grid;grid-template-columns:26px minmax(0,1fr);gap:2px 8px;padding:8px;border-radius:14px;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);box-shadow:0 0 0 1px rgba(255,255,255,.12) inset}
+.ai-ntf i{grid-row:span 3;width:26px;height:26px;border-radius:7px;display:grid;place-items:center}
+.ai-ntf i svg{width:15px;height:15px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ai-ntf .ap{font-size:9px;opacity:.75;display:flex;justify-content:space-between}
+.ai-ntf b{font-size:11px}
+.ai-ntf span{font-size:10.5px;opacity:.95;line-height:1.4}
+.i-shop{background:#5e8e3e}.i-mail{background:linear-gradient(135deg,#2f7bf6,#1a55c4)}.i-wa{background:#25d366;border-radius:50%!important}
 .ai-demo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
 
 /* ===== compact layout ===== */
@@ -1129,43 +1154,47 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
     <div class="case-top">
       <div>
         <span class="label">Case 04 · AI product · 2026</span>
-        <h2>Layan<span>An AI sales assistant I built from scratch: it answers, sells and hands off, 24/7</span></h2>
+        <h2>Layan<span>The AI sales assistant I built from scratch: she answers, sells, closes and follows up, 24/7</span></h2>
         <div class="chips"><span class="chip">AI sales assistant</span><span class="chip">WhatsApp</span><span class="chip">Live store data</span><span class="chip">Built from scratch</span></div>
       </div>
-      <p class="lede">Layan is the AI assistant I designed and built from scratch for House of Care, and the base of Leen, the version I offer to other brands. She talks to customers in Arabic on WhatsApp, recommends products from the live store, builds the cart, nudges toward free delivery and confirms the order. When a person is needed, she hands over. She does the job of a team of chat moderators, with more consistent answers, at zero added cost to the business.</p>
+      <p class="lede">Meet Layan, the AI sales assistant I designed and built from scratch for House of Care, and the base of Leen, the version I offer to other brands. She greets every customer in warm, natural Arabic, recommends the right products with photo cards, pushes the basket past free delivery, closes the order in the chat and alerts the team on Shopify, email and WhatsApp at the same moment. If a customer goes quiet, she follows up. She does the work of a full moderation team, around the clock, at zero added cost.</p>
     </div>
 
     <div class="kpis">
       <div class="kpi"><span class="num">0</span><small>added cost to the business</small></div>
-      <div class="kpi"><span class="num">24/7</span><small>instant replies in Arabic, no shifts or waiting</small></div>
-      <div class="kpi"><span class="num">1</span><small>assistant doing a moderation team's job, with more consistent answers</small></div>
-      <div class="kpi"><span class="num">100%</span><small>designed and built by me, from scratch</small></div>
+      <div class="kpi"><span class="num">24/7</span><small>instant replies, no shifts, no waiting</small></div>
+      <div class="kpi"><span class="num">3</span><small>instant alerts on every order: Shopify, email and WhatsApp</small></div>
+      <div class="kpi"><span class="num">1</span><small>assistant doing a full moderation team's job</small></div>
     </div>
 
     <div class="gallery" aria-label="Sample Layan conversations">
-      <figure class="shot"><div class="phone"><div class="ai-screen" role="img" aria-label="Sample chat: a customer asks for a sugar substitute for coffee; Layan replies with two product cards, then declines to give medical advice and offers the nutrition facts instead."><div class="ai-bar"><span class="ai-av"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></span><span class="ai-who"><b>ليان · House of Care</b><small>متصلة الآن</small></span></div><div class="ai-msgs"><div class="ai-b c">مرحبا، بدي بديل سكر للقهوة</div><div class="ai-b l">أهلين! هدول أكثر بديلين بيطلبوهم للقهوة:</div><div class="ai-card"><i class="ai-th" style="--h:150"><svg viewBox="0 0 24 24"><path d="M5 19c0-9 6-14 14-14 0 8-5 14-14 14Z"/><path d="M5 19 13 11"/></svg></i><div><b>محلّي فاكهة الراهب 250 غ</b><span>4.50 د.أ</span></div><div class="ai-btns"><em>أضف للسلة</em><em>عرض المنتج</em></div></div><div class="ai-card"><i class="ai-th" style="--h:195"><svg viewBox="0 0 24 24"><path d="M5 19c0-9 6-14 14-14 0 8-5 14-14 14Z"/><path d="M5 19 13 11"/></svg></i><div><b>محلّي جوستيفيا 50 ظرف</b><span>4.00 د.أ</span></div><div class="ai-btns"><em>أضف للسلة</em><em>عرض المنتج</em></div></div><div class="ai-b c">الراهب مناسب لمرضى السكري؟</div><div class="ai-b l">ما بقدر أعطي نصيحة طبية، الأفضل تسأل طبيبك. بس بقدر أبعتلك المكونات والقيم الغذائية للمنتج.</div></div><div class="ai-in"><span>اكتب رسالة</span><i></i></div></div></div><figcaption><b>Recommends from the live store</b>Product cards instead of links, and no medical advice</figcaption></figure>
-      <figure class="shot"><div class="phone"><div class="ai-screen" role="img" aria-label="Sample chat: Layan adds the product to the cart, shows how much is left for free delivery and suggests an add-on, which the customer adds."><div class="ai-bar"><span class="ai-av"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></span><span class="ai-who"><b>ليان · House of Care</b><small>متصلة الآن</small></span></div><div class="ai-msgs"><div class="ai-b c">بدي الراهب 250 غ</div><div class="ai-b l">تمام، أضفته لسلتك ✅</div><div class="ai-sys">سلتك: 4.50 د.أ</div><div class="ai-b l">باقيلك 25.50 د.أ وبيصير التوصيل مجاني 🚚 بتحب تضيف معه:</div><div class="ai-card"><i class="ai-th" style="--h:35"><svg viewBox="0 0 24 24"><path d="M5 19c0-9 6-14 14-14 0 8-5 14-14 14Z"/><path d="M5 19 13 11"/></svg></i><div><b>محلّي الألولوز 500 غ</b><span>8.00 د.أ</span></div><div class="ai-btns"><em>أضف للسلة</em></div></div><div class="ai-b c">ضيف الألولوز</div><div class="ai-b l">تم ✅ صار مجموع سلتك 12.50 د.أ</div></div><div class="ai-in"><span>اكتب رسالة</span><i></i></div></div></div><figcaption><b>Builds the cart and sells more</b>Shows what's left for free delivery and suggests an add-on</figcaption></figure>
-      <figure class="shot"><div class="phone"><div class="ai-screen" role="img" aria-label="Sample chat: Layan collects the delivery details, confirms the order, alerts the team in the store and on WhatsApp, then hands the chat to a human when asked."><div class="ai-bar"><span class="ai-av"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></span><span class="ai-who"><b>ليان · House of Care</b><small>متصلة الآن</small></span></div><div class="ai-msgs"><div class="ai-b l">الدفع عند الاستلام. ابعتلي اسمك وعنوانك ورقم تلفونك وبثبّتلك الطلب</div><div class="ai-b c">سارة · عمّان، خلدا · <bdi dir="ltr" style="white-space:nowrap">079 ••• ••••</bdi></div><div class="ai-b l">تم تأكيد طلبك ✅ وبتوصلك رسالة مع كل تحديث على الطلب.</div><div class="ai-sys">طلب جديد ← المتجر + واتساب الفريق</div><div class="ai-b c">بدي أحكي مع حدا من الفريق</div><div class="ai-b l">أكيد! حوّلتك لزميلتي من خدمة العملاء، وهي رح تكمل معك هون.</div><div class="ai-sys">تم التحويل لموظف · ليان متوقفة لهذه المحادثة</div></div><div class="ai-in"><span>اكتب رسالة</span><i></i></div></div></div><figcaption><b>Closes the order, then hands off</b>Alerts the team in the store and on WhatsApp</figcaption></figure>
+      <figure class="shot"><div class="phone"><div class="ai-screen" role="img" aria-label="Sample chat: the customer asks for a sugar substitute for coffee; Layan replies with a product card, then offers the larger, better-value size."><div class="ai-bar"><span class="ai-av hc"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:#04121a;stroke-width:2"><path d="M5 19c0-9 6-14 14-14 0 8-5 14-14 14Z"/><path d="M5 19 13 11"/></svg></span><span class="ai-who"><b>House of Care</b><small>متصل الآن</small></span></div><div class="ai-msgs"><div class="ai-b c">بدي بديل سكر للقهوة ☕</div><div class="ai-b l"><span class="ai-nm">🌿 ليان</span>هلا 🌿 لقهوتك هدول الأكثر طلباً عنا:</div><div class="ai-card"><i class="ai-th" style="--h:150"><svg viewBox="0 0 24 24"><path d="M5 19c0-9 6-14 14-14 0 8-5 14-14 14Z"/><path d="M5 19 13 11"/></svg></i><div><b>محلّي فاكهة الراهب 250 غ</b><span>4.50 د.أ</span></div><div class="ai-btns"><em>أضف للسلة</em><em>عرض المنتج</em></div></div><div class="ai-b c">في منه حجم أكبر؟</div><div class="ai-b l"><span class="ai-nm">🌿 ليان</span>أكيد! في حجم 1 كغ بـ 14 دينار، بيوفرلك أكثر 👌 بضيفلك إياه على السلة؟</div></div><div class="ai-in"><span>اكتب رسالة</span><i></i></div></div></div><figcaption><b>Recommends like an expert</b>Photo cards with price and one-tap add to cart</figcaption></figure>
+      <figure class="shot"><div class="phone"><div class="ai-screen" role="img" aria-label="Sample chat: Layan adds two items, shows only 2 JOD is left for free delivery, suggests peanut butter and the basket reaches free delivery."><div class="ai-bar"><span class="ai-av hc"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:#04121a;stroke-width:2"><path d="M5 19c0-9 6-14 14-14 0 8-5 14-14 14Z"/><path d="M5 19 13 11"/></svg></span><span class="ai-who"><b>House of Care</b><small>متصل الآن</small></span></div><div class="ai-msgs"><div class="ai-b c">بدي 2 كيلو راهب</div><div class="ai-b l"><span class="ai-nm">🌿 ليان</span>تم ✅ ضفتلك 2 كيلو راهب</div><div class="ai-sys">سلتك: 28.00 د.أ</div><div class="ai-b l"><span class="ai-nm">🌿 ليان</span>باقيلك دينارين بس وبيصير التوصيل مجاني 🚚 جرّب معه:</div><div class="ai-card"><i class="ai-th" style="--h:30"><svg viewBox="0 0 24 24"><path d="M5 19c0-9 6-14 14-14 0 8-5 14-14 14Z"/><path d="M5 19 13 11"/></svg></i><div><b>زبدة الفول السوداني 280 غ</b><span>2.50 د.أ</span></div><div class="ai-btns"><em>أضف للسلة</em></div></div><div class="ai-b c">ضيفها 👍</div><div class="ai-b l"><span class="ai-nm">🌿 ليان</span>صار مجموعك 30.50 د.أ والتوصيل مجاني 🎉</div></div><div class="ai-in"><span>اكتب رسالة</span><i></i></div></div></div><figcaption><b>Upsells to free delivery</b>Turns a 28 JOD basket into a free-delivery order</figcaption></figure>
+      <figure class="shot"><div class="phone"><div class="ai-screen" role="img" aria-label="Sample chat: Layan confirms order 1063 and shows a full summary in the chat: four products, free delivery, total 254 JOD, cash on delivery."><div class="ai-bar"><span class="ai-av hc"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:#04121a;stroke-width:2"><path d="M5 19c0-9 6-14 14-14 0 8-5 14-14 14Z"/><path d="M5 19 13 11"/></svg></span><span class="ai-who"><b>House of Care</b><small>متصل الآن</small></span></div><div class="ai-msgs"><div class="ai-b c">تمام، أكّدي الطلب</div><div class="ai-b l"><span class="ai-nm">🌿 ليان</span>تم تأكيد طلبك 🎉 هاد ملخص طلبك:</div><div class="ai-sum"><b class="t">ملخص الطلب #1063</b><div><span>راهب 1 كغ × 10</span><span>140.00</span></div><div><span>ألولوز 500 غ × 8</span><span>64.00</span></div><div><span>شراب بدون سكر × 5</span><span>30.00</span></div><div><span>زبدة فول سوداني × 8</span><span>20.00</span></div><div><span>التوصيل</span><span>مجاني</span></div><div class=tot><span>الإجمالي</span><span>254.00 د.أ</span></div><div><span>الدفع</span><span>عند الاستلام</span></div></div><div class="ai-b l"><span class="ai-nm">🌿 ليان</span>بتوصلك رسالة مع كل تحديث على طلبك 🚚 بالهنا مقدماً!</div></div><div class="ai-in"><span>اكتب رسالة</span><i></i></div></div></div><figcaption><b>Closes the order in the chat</b>Full order summary, cash on delivery</figcaption></figure>
+      <figure class="shot"><div class="phone"><div class="ai-lock" role="img" aria-label="Phone lock screen with three instant alerts for the same order: Shopify, email and WhatsApp, each reading New order, order 1063, total 254 JOD."><div class="tm">11:42</div><div class="dt">الثلاثاء</div><div class="hd">الإشعارات</div><div class="ai-ntf"><i class="i-shop"><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></i><div class="ap"><span>Shopify</span><span>الآن</span></div><b>طلب جديد 🥳</b><span>الطلب رقم #1063 إجمالي 254 دينار</span></div><div class="ai-ntf"><i class="i-mail"><svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="m4 7 8 6 8-6"/></svg></i><div class="ap"><span>البريد · House of Care</span><span>الآن</span></div><b>طلب جديد 🥳</b><span>الطلب رقم #1063 إجمالي 254 دينار</span></div><div class="ai-ntf"><i class="i-wa"><svg viewBox="0 0 24 24"><path d="M5 19l1.2-3.6A7.5 7.5 0 1 1 9 18.2L5 19Z"/></svg></i><div class="ap"><span>WhatsApp · ليان</span><span>الآن</span></div><b>طلب جديد 🥳</b><span>الطلب رقم #1063 إجمالي 254 دينار · ادفع عند الاستلام</span></div></div></div><figcaption><b>Alerts the team instantly</b>"New order 🥳" on Shopify, email and WhatsApp at once</figcaption></figure>
+      <figure class="shot"><div class="phone"><div class="ai-screen" role="img" aria-label="Sample chat: the customer asks for something sweet for breakfast and goes quiet; one hour later Layan follows up about the hazelnut spread."><div class="ai-bar"><span class="ai-av hc"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:#04121a;stroke-width:2"><path d="M5 19c0-9 6-14 14-14 0 8-5 14-14 14Z"/><path d="M5 19 13 11"/></svg></span><span class="ai-who"><b>House of Care</b><small>متصل الآن</small></span></div><div class="ai-msgs"><div class="ai-b c">بدي إشي حلو للفطور 😋</div><div class="ai-b l"><span class="ai-nm">🌿 ليان</span>عنا الأكثر طلباً للفطور، بتجنن 😋</div><div class="ai-card"><i class="ai-th" style="--h:25"><svg viewBox="0 0 24 24"><path d="M5 19c0-9 6-14 14-14 0 8-5 14-14 14Z"/><path d="M5 19 13 11"/></svg></i><div><b>شوكولاتة البندق 280 غ</b><span>6.00 د.أ</span></div><div class="ai-btns"><em>أضف للسلة</em><em>عرض المنتج</em></div></div><div class="ai-sys">بعد ساعة ⏱</div><div class="ai-b l"><span class="ai-nm">🌿 ليان</span>لسا معنا؟ 😊 شوكولاتة البندق اللي عجبتك لسا متوفرة، بضيفهالك على السلة بكبسة وحدة؟</div></div><div class="ai-in"><span>اكتب رسالة</span><i></i></div></div></div><figcaption><b>Follows up after 1 hour</b>A friendly nudge about what they asked for</figcaption></figure>
+      <figure class="shot"><div class="phone"><div class="ai-screen" role="img" aria-label="Sample chat: 24 hours later Layan sends a useful breakfast-ideas guide linked to the products the customer asked about, plus a free-delivery reason to order today."><div class="ai-bar"><span class="ai-av hc"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:#04121a;stroke-width:2"><path d="M5 19c0-9 6-14 14-14 0 8-5 14-14 14Z"/><path d="M5 19 13 11"/></svg></span><span class="ai-who"><b>House of Care</b><small>متصل الآن</small></span></div><div class="ai-msgs"><div class="ai-sys">بعد 24 ساعة 📅</div><div class="ai-b l"><span class="ai-nm">🌿 ليان</span>هلا من جديد 🌿 بما إنك بتدوّر على فطور طيب، جمعتلك 5 أفكار سريعة مع شوكولاتة البندق وزبدة الفول السوداني 👇</div><div class="ai-link"><i></i><b>5 أفكار فطور سريعة وطيبة</b><small>houseofcarejo.com/blogs</small><em>اقرأ الأفكار</em></div><div class="ai-b l"><span class="ai-nm">🌿 ليان</span>ولو طلبت اليوم فوق 30 دينار، التوصيل علينا 🚚</div></div><div class="ai-in"><span>اكتب رسالة</span><i></i></div></div></div><figcaption><b>Brings them back after 24 hours</b>A useful guide plus a reason to order today</figcaption></figure>
     </div>
 
-    <div class="ledger-head"><h3>What Layan does</h3><span class="label">Sells, serves, works with the team</span></div>
+    <div class="ledger-head"><h3>What Layan does</h3><span class="label">Sells, follows up, keeps the team in the loop</span></div>
     <div class="ledger">
-      <div class="group"><h3>Sells</h3><ul>
-        <li>Shows product cards with the photo, price and buttons inside the chat, instead of sending links.</li>
-        <li>Builds the cart and takes the order in the chat, then confirms it.</li>
-        <li>Suggests the right add-on to reach free delivery.</li>
+      <div class="group"><h3>Sells like your best salesperson</h3><ul>
+        <li>Product cards with photo, price and one-tap add to cart, right inside the chat.</li>
+        <li>Builds the cart and closes the order in the chat, with a full order summary.</li>
+        <li>Smart upsells that push every basket past free delivery.</li>
       </ul></div>
-      <div class="group"><h3>Serves</h3><ul>
-        <li>Replies instantly in Arabic, day and night, in the brand's tone.</li>
-        <li>Pulls products and prices from the live store, so she never makes up a price.</li>
-        <li>Tells customers where their order is.</li>
+      <div class="group"><h3>Never lets a lead go cold</h3><ul>
+        <li>A friendly reminder one hour later about exactly what the customer asked for.</li>
+        <li>A value message after 24 hours: recipes, guides and a reason to order today.</li>
+        <li>Every link she sends is UTM-tracked, so you see the sales she brings in.</li>
       </ul></div>
-      <div class="group"><h3>Works with the team</h3><ul>
-        <li>Sends every new order to the store and to the team's WhatsApp at the same time.</li>
-        <li>Hands the chat to a person when needed, and stays quiet for that customer.</li>
+      <div class="group"><h3>Keeps the team in the loop</h3><ul>
+        <li>"New order 🥳" alerts on Shopify, email and WhatsApp the second an order lands.</li>
+        <li>Hands the chat to a person in one tap, and the team can reply as a human from the inbox at any time.</li>
       </ul></div>
-      <div class="group"><h3>Safe &amp; controlled</h3><ul>
-        <li>Brand guardrails: no medical advice, no invented prices, no promises the brand can't keep.</li>
+      <div class="group"><h3>Speaks your brand</h3><ul>
+        <li>Warm, natural Arabic with the brand's own personality.</li>
+        <li>Answers from the live catalogue, so products and prices are always right.</li>
         <li>Owner controls: switch her on or off and change her tone and alerts, no code needed.</li>
       </ul></div>
     </div>
