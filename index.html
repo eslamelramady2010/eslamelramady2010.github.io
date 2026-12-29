@@ -186,9 +186,9 @@ a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .lp-body p{font-size:13.5px;line-height:1.45}
 .lp-nums{display:flex;flex-wrap:wrap;gap:4px 10px;white-space:nowrap;font-size:12.5px;color:var(--muted);margin-top:auto;border-top:1px solid var(--line);padding-top:8px}
 .lp-nums b{color:var(--ink);font-weight:500}
-.hero .index{grid-template-columns:repeat(5,minmax(0,1fr))}
+.hero .index{grid-template-columns:repeat(3,minmax(0,1fr))}
 .hero .index .big{font-size:clamp(20px,2.2vw,25px)}
-@media (max-width:980px){.lp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero .index{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .index a:nth-child(5){grid-column:1/-1}}
+@media (max-width:980px){.lp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero .index{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.lp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .index{grid-template-columns:minmax(0,1fr)}.eg-top{grid-template-columns:minmax(0,1fr)}}
 
 
@@ -464,6 +464,52 @@ footer .in{border-top-color:var(--line)}
 .i-shop{background:#5e8e3e}.i-mail{background:linear-gradient(135deg,#2f7bf6,#1a55c4)}.i-wa{background:#25d366;border-radius:50%!important}
 .ai-demo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
 
+/* ===== BlinkBuy (case 05) ===== */
+:root{--bb:#c2410c;--bb-soft:#fdeee4}
+:root:not(#__g){--bb:#fb923c;--bb-soft:rgba(251,146,60,.12)}
+#bb{--tone:var(--bb);--tone-soft:var(--bb-soft)}
+#go-bb .k{color:#fdba74}
+.bb-screen{aspect-ratio:9/19.5;border-radius:35px;overflow:hidden;background:#fff;color:#14161f;display:flex;flex-direction:column;font-family:-apple-system,"Segoe UI",Inter,system-ui,sans-serif;text-align:left;direction:ltr}
+.bb-ann{flex:none;background:#14161f;color:#fff;font-size:8.5px;line-height:1.35;text-align:center;padding:30px 8px 6px;letter-spacing:.01em}
+.bb-ann b{color:#fdba74}
+.bb-hd{flex:none;display:flex;align-items:center;justify-content:space-between;padding:8px 11px;border-bottom:1px solid #eef0f4}
+.bb-hd i{width:16px;height:2px;background:#14161f;box-shadow:0 5px 0 #14161f,0 -5px 0 #14161f;display:block}
+.bb-logo{font-weight:800;font-size:14px;letter-spacing:-.02em;display:flex;align-items:center;gap:3px}
+.bb-logo svg{width:13px;height:13px;fill:#f97316}
+.bb-cart{position:relative;width:18px;height:18px}
+.bb-cart svg{width:18px;height:18px;fill:none;stroke:#14161f;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.bb-cart em{position:absolute;top:-4px;right:-5px;font-style:normal;font-size:7.5px;font-weight:700;background:#f97316;color:#fff;border-radius:999px;padding:0 4px;line-height:12px}
+.bb-body{flex:1;overflow:hidden;display:flex;flex-direction:column;gap:8px;padding:9px 10px}
+.bb-hero{border-radius:14px;padding:13px 12px;color:#fff;background:radial-gradient(120% 90% at 100% 0%,#fbbf24 0%,transparent 55%),linear-gradient(135deg,#f97316,#dc2626 70%,#9f1239)}
+.bb-hero h4{margin:0;font-size:17px;line-height:1.12;font-weight:800;letter-spacing:-.02em}
+.bb-hero p{margin:5px 0 9px;font-size:9.5px;line-height:1.4;opacity:.95}
+.bb-cd{display:flex;gap:4px;align-items:center;font-size:8px;text-transform:uppercase;letter-spacing:.06em}
+.bb-cd span{display:grid;place-items:center;min-width:26px;padding:3px 0;border-radius:6px;background:rgba(0,0,0,.28);font:700 13px/1.1 ui-monospace,Menlo,monospace;letter-spacing:0}
+.bb-btn{display:block;margin-top:10px;text-align:center;background:#fff;color:#c2410c;font-weight:700;font-size:10px;padding:7px;border-radius:999px}
+.bb-sec{display:flex;justify-content:space-between;align-items:baseline;font-size:11.5px;font-weight:800}
+.bb-sec small{font-size:9px;font-weight:600;color:#c2410c}
+.bb-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.bb-p{font-size:9px;line-height:1.3}
+.bb-p .im{position:relative;aspect-ratio:1/.9;border-radius:10px;display:grid;place-items:center;font-size:26px;background:linear-gradient(140deg,hsl(var(--h) 85% 94%),hsl(var(--h) 70% 84%));margin-bottom:4px}
+.bb-p .im b{position:absolute;top:5px;left:5px;font-size:8px;font-weight:800;background:#dc2626;color:#fff;border-radius:5px;padding:1px 4px}
+.bb-p .im em{position:absolute;bottom:5px;left:5px;right:5px;font-style:normal;font-size:7.5px;font-weight:700;text-align:center;background:#14161f;color:#fdba74;border-radius:5px;padding:2px 0}
+.bb-p .nm{display:block;font-weight:600;height:2.6em;overflow:hidden}
+.bb-p .pr{display:flex;gap:4px;align-items:baseline;margin-top:2px}
+.bb-p .pr b{color:#c2410c;font-size:10.5px}
+.bb-p .pr s{color:#8b90a0;font-size:8.5px}
+.bb-chips{display:flex;gap:4px;flex-wrap:wrap}
+.bb-chips span{font-size:8.5px;font-weight:600;padding:3px 7px;border-radius:999px;background:#f3f4f7;color:#3b3f4d}
+.bb-chips span.on{background:#14161f;color:#fff}
+.bb-trust{display:flex;flex-direction:column;gap:5px}
+.bb-t{display:grid;grid-template-columns:26px minmax(0,1fr);gap:1px 8px;align-items:center;padding:6px 8px;border-radius:11px;background:#f6f7f9}
+.bb-t i{grid-row:span 2;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:#fff1e6}
+.bb-t i svg{width:14px;height:14px;fill:none;stroke:#c2410c;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bb-t b{font-size:10px}
+.bb-t span{font-size:8.5px;color:#5b6070;line-height:1.35}
+.bb-ship{border-radius:11px;padding:8px 10px;background:#14161f;color:#fff;font-size:9px;line-height:1.45}
+.bb-ship b{display:block;font-size:11px;color:#fdba74}
+.bb-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+
 /* ===== compact layout ===== */
 .hl{color:#ffd54f;text-shadow:0 0 16px rgba(255,213,79,.45)}
 .clients{padding:40px 0 28px;border-bottom:1px solid var(--line);overflow:hidden}
@@ -533,7 +579,7 @@ html.js .hero h1 .ln{display:block;opacity:0;transform:translateY(40px);filter:b
 html.js .hero h1 .ln:nth-child(2){animation-delay:.12s}
 html.js .hero .label,html.js .hero .pitch,html.js .hero .contact,html.js .hero .cta,html.js .hero .index a{opacity:0;animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) forwards}
 html.js .hero .label{animation-delay:.05s} html.js .hero .pitch{animation-delay:.35s} html.js .hero .contact{animation-delay:.45s} html.js .hero .cta{animation-delay:.55s}
-html.js .hero .index a:nth-child(1){animation-delay:.65s} html.js .hero .index a:nth-child(2){animation-delay:.75s} html.js .hero .index a:nth-child(3){animation-delay:.85s} html.js .hero .index a:nth-child(4){animation-delay:.95s} html.js .hero .index a:nth-child(5){animation-delay:1.05s}
+html.js .hero .index a:nth-child(1){animation-delay:.65s} html.js .hero .index a:nth-child(2){animation-delay:.75s} html.js .hero .index a:nth-child(3){animation-delay:.85s} html.js .hero .index a:nth-child(4){animation-delay:.95s} html.js .hero .index a:nth-child(5){animation-delay:1.05s} html.js .hero .index a:nth-child(6){animation-delay:1.15s}
 @keyframes rise{to{opacity:1;transform:none;filter:blur(0)}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 .hero{position:relative;overflow:hidden}
@@ -781,7 +827,8 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
       <a href="#lx" id="go-lx"><span class="k">02 · UAE · 2023–2025</span><span class="big">Luxuria Rent Car</span><small>Car rental · 200-car fleet full in peak seasons</small></a>
       <a href="#hc" id="go-hc"><span class="k">03 · Jordan → KSA · 2026–now</span><span class="big">House of Care</span><small>Healthy food · 150+ product Shopify store</small></a>
       <a href="#ai" id="go-ai"><span class="k">04 · AI product · 2026</span><span class="big">Layan AI assistant</span><small>Answers, sells &amp; hands off on WhatsApp, 24/7</small></a>
-      <a href="#eg" id="go-eg"><span class="k">05 · Alexandria · 2025–2026</span><span class="big">Local brands</span><small>Fashion, food, sports &amp; retail · video content</small></a>
+      <a href="#bb" id="go-bb"><span class="k">05 · USA · Dec 2026–now</span><span class="big">BlinkBuy</span><small>US closeout grocery store · Shopify flash deals</small></a>
+      <a href="#eg" id="go-eg"><span class="k">06 · Alexandria · 2025–2026</span><span class="big">Local brands</span><small>Fashion, food, sports &amp; retail · video content</small></a>
     </nav>
   </div>
 </section>
@@ -1208,11 +1255,71 @@ html.js .in-view .bar,html.js .bar.in-view{transform:none}
 
 
 <!-- CASE 05 -->
+<section class="case" id="bb">
+  <div class="in">
+    <div class="case-top">
+      <div>
+        <span class="label">Case 05 · New York, USA · Dec 2026 – now</span>
+        <h2>BlinkBuy<span>A US Shopify store for brand-name groceries and household goods at closeout prices</span></h2>
+        <div class="chips"><span class="chip">US e-commerce</span><span class="chip">Shopify</span><span class="chip">Flash deals</span><span class="chip">Just launched</span></div>
+      </div>
+      <p class="lede">BlinkBuy sells brand-name groceries, snacks, coffee, personal care and household goods from a closeout and overstock business in Staten Island, New York, and ships them anywhere in the USA. I built the Shopify store and its launch around one promise: big brands at flash prices, gone when the clock hits zero. That meant a flash-deal store with a live countdown, every saving shown in plain sight, free shipping from $50 to grow the basket, a trust layer for a brand nobody knows yet, and unit economics worked out before the first ad dollar.</p>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi"><span class="num">35+</span><small>brand-name deals live: Dove, Tide, Downy, Ferrero and more</small></div>
+      <div class="kpi"><span class="num">62%</span><small>biggest saving off list price, shown on every product</small></div>
+      <div class="kpi"><span class="num">$50</span><small>free-shipping threshold, set to grow the basket</small></div>
+      <div class="kpi"><span class="num">1–5</span><small>days USPS delivery anywhere in the USA</small></div>
+    </div>
+
+    <div class="gallery" aria-label="BlinkBuy storefront mock-ups">
+      <figure class="shot"><div class="phone"><div class="bb-screen" role="img" aria-label="Mock-up of the BlinkBuy homepage on mobile: free shipping on orders over 50 dollars, the hero line Big brands, flash prices, gone when the clock hits zero, a countdown and the first flash deals."><div class="bb-ann"><b>FREE shipping</b> on orders $50+ · Fast USPS delivery anywhere in the USA</div><div class="bb-hd"><i></i><span class="bb-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>BlinkBuy</span><span class="bb-cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></span></div><div class="bb-body"><div class="bb-hero"><h4>Big brands.<br>Flash prices.</h4><p>Gone when the clock hits zero. New grocery, snack and household deals every day.</p><div class="bb-cd">Ends in <span data-cd="h">05</span>:<span data-cd="m">42</span>:<span data-cd="s">17</span></div><span class="bb-btn">Shop flash deals →</span></div><div class="bb-sec">Flash Deals <small>See all</small></div><div class="bb-grid"><div class="bb-p"><div class="im" style="--h:30">🍫<b>-20%</b></div><span class="nm">Ferrero Rocher Squares, 3.7 oz</span><div class="pr"><b>$3.99</b><s>$4.97</s></div></div><div class="bb-p"><div class="im" style="--h:210">🧺<b>-37%</b></div><span class="nm">Tide with a Touch of Downy, 4-pack</span><div class="pr"><b>$11.99</b><s>$19.16</s></div></div></div></div></div></div><figcaption><b>One promise, above the fold</b>Big brands at flash prices, with a live countdown</figcaption></figure>
+      <figure class="shot"><div class="phone"><div class="bb-screen" role="img" aria-label="Mock-up of the Flash Deals collection: category chips and four products, each showing the deal price next to the list price, with one item marked Only 9 left."><div class="bb-ann"><b>FREE shipping</b> on orders $50+ · Fast USPS delivery anywhere in the USA</div><div class="bb-hd"><i></i><span class="bb-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>BlinkBuy</span><span class="bb-cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><em>2</em></span></div><div class="bb-body"><div class="bb-sec">Flash Deals <small>35+ deals</small></div><div class="bb-chips"><span class="on">All</span><span>Snacks</span><span>Personal care</span><span>Household</span></div><div class="bb-grid"><div class="bb-p"><div class="im" style="--h:0">🎄<b>-62%</b></div><span class="nm">Red Snowflake paper plates, 16 ct</span><div class="pr"><b>$1.99</b><s>$5.19</s></div></div><div class="bb-p"><div class="im" style="--h:28">🧴<b>-51%</b></div><span class="nm">AXE Golden Mango Body Wash, 18 fl oz</span><div class="pr"><b>$14.99</b><s>$30.66</s></div></div><div class="bb-p"><div class="im" style="--h:25">☕<b>-31%</b></div><span class="nm">Maxwell House Whole Bean, 2 lb</span><div class="pr"><b>$9.99</b><s>$14.47</s></div></div><div class="bb-p"><div class="im" style="--h:330">🍬<b>-17%</b><em>Only 9 left!</em></div><span class="nm">Airheads Xtremes Berry belts, 18 ct</span><div class="pr"><b>$21.49</b><s>$25.79</s></div></div></div></div></div></div><figcaption><b>Every saving in plain sight</b>Deal price next to list price, low-stock urgency</figcaption></figure>
+      <figure class="shot"><div class="phone"><div class="bb-screen" role="img" aria-label="Mock-up of the trust section: 100 percent genuine brands, closeout and overstock, ships from Staten Island New York, and refunds for damaged or expired items, plus USPS delivery times."><div class="bb-ann"><b>FREE shipping</b> on orders $50+ · Fast USPS delivery anywhere in the USA</div><div class="bb-hd"><i></i><span class="bb-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>BlinkBuy</span><span class="bb-cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><em>2</em></span></div><div class="bb-body"><div class="bb-sec">Why shop BlinkBuy</div><div class="bb-trust"><div class="bb-t"><i><svg viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></svg></i><b>100% genuine brands</b><span>Dove, Tide, Downy and more</span></div><div class="bb-t"><i><svg viewBox="0 0 24 24"><path d="M3 7h18v13H3z"/><path d="M3 7l2-3h14l2 3"/><path d="M10 11h4"/></svg></i><b>Closeout &amp; overstock</b><span>That is why the prices are this low</span></div><div class="bb-t"><i><svg viewBox="0 0 24 24"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11Z"/><circle cx="12" cy="10" r="2"/></svg></i><b>Ships from Staten Island, NY</b><span>USPS to anywhere in the USA</span></div><div class="bb-t"><i><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 4v4h4"/></svg></i><b>Damaged or expired? Refunded</b><span>Report it within 7 days of delivery</span></div></div><div class="bb-ship"><b>FREE shipping on orders $50+</b>USPS Standard: 2–5 business days<br>USPS Priority: 1–3 business days</div><div class="bb-sec">Shop by category</div><div class="bb-chips"><span class="on">Flash Deals</span><span>Personal Care</span><span>Household</span><span>Snacks &amp; Coffee/Tea</span><span>Christmas</span></div></div></div></div><figcaption><b>Trust for a brand-new store</b>Genuine brands, clear sourcing, a refund promise</figcaption></figure>
+    </div>
+
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="bb-more"><span class="t">View full case</span><span class="ic" aria-hidden="true">＋</span></button>
+    <div class="more" id="bb-more" hidden>
+
+    <div class="ledger-head"><h3>What I executed</h3><span class="label">Store, offer, trust, launch</span></div>
+    <div class="ledger">
+      <div class="group"><h3>Store build</h3><ul>
+        <li>Built blinkbuy.food on Shopify for the US market, from an empty store to live.</li>
+        <li>Organised the catalogue into Flash Deals, Personal Care, Household, Snacks &amp; Coffee/Tea and seasonal collections such as Christmas.</li>
+        <li>Showed the list price next to the deal price on every product, so the saving does the selling.</li>
+      </ul></div>
+      <div class="group"><h3>Offer &amp; conversion</h3><ul>
+        <li>Built the brand around one line: "Big brands. Flash prices. Gone when the clock hits zero."</li>
+        <li>Set free shipping from $50, announced in the top bar on every page, to lift the average order.</li>
+        <li>Added low-stock urgency on limited items ("Only 9 left!") and new deals every day.</li>
+      </ul></div>
+      <div class="group"><h3>Trust for a new brand</h3><ul>
+        <li>"100% genuine brands" up front, with the brands customers already know.</li>
+        <li>Clear closeout &amp; overstock sourcing, so the low prices make sense instead of looking suspicious.</li>
+        <li>A refund promise for damaged or expired items, and clear USPS delivery times: Standard 2–5 days, Priority 1–3.</li>
+      </ul></div>
+      <div class="group"><h3>Launch &amp; growth</h3><ul>
+        <li>Worked out the unit economics before spending: gross margin, shipping cost per order and the break-even ROAS for ads.</li>
+        <li>Planned the US launch ads: Meta Advantage+ Shopping and catalogue ads first, retargeting next, then Google Shopping as the next test.</li>
+        <li>Added an affiliate program page for referral sales.</li>
+      </ul></div>
+    </div>
+    </div>
+    <div class="bb-foot">
+      <p class="fine">BlinkBuy launched in December 2026, so there are no sales figures to show yet. The screens are mock-ups built from the live store's real products and prices.</p>
+      <a class="btn" href="https://blinkbuy.food/" target="_blank" rel="noopener">Visit blinkbuy.food ↗</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- CASE 06 -->
 <section class="case" id="eg">
   <div class="in">
     <div class="case-top">
       <div>
-        <span class="label">Case 05 · Alexandria, Egypt · 2025–2026</span>
+        <span class="label">Case 06 · Alexandria, Egypt · 2025–2026</span>
         <h2>Local brands<span>Video content for fashion, food, sports and retail brands in Alexandria</span></h2>
         <div class="chips"><span class="chip">Fashion retail</span><span class="chip">Food</span><span class="chip">Sports &amp; fitness</span><span class="chip">Retail destination</span><span class="chip">Reels &amp; social posts</span></div>
       </div>
@@ -1600,6 +1707,11 @@ document.querySelectorAll('.more-btn').forEach(function(b){
     else { b.closest('.case').scrollIntoView({behavior:'smooth',block:'start'}); }
   });
 });
+</script>
+
+<script>
+(function(){var box=document.querySelector('#bb .bb-cd');if(!box)return;var t=5*3600+42*60+17,q=function(k){return box.querySelector('[data-cd="'+k+'"]')},p=function(n){return(n<10?'0':'')+n};
+setInterval(function(){t=t>0?t-1:5*3600+42*60+17;q('h').textContent=p(Math.floor(t/3600));q('m').textContent=p(Math.floor(t%3600/60));q('s').textContent=p(t%60)},1000)})();
 </script>
 </body>
 </html>
